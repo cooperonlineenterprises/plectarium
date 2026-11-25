@@ -20,3 +20,5 @@
 | Control completion | Terminal job orchestration state. |
 | Capability completion | Family-defined work completion preserved from the result. |
 | Air-gap bundle | Content-addressed export/import manifest with replay and source-context protection. |
+
+Use **specialist** in product discovery, onboarding, help and conversation. A **standalone capability** is the independently usable, versioned unit in architecture, manifests and APIs. An **operation** is an action within it. Its **engine** implements domain behavior. A shared **component**, such as Project Workspace Core, provides infrastructure. Reserve **agent** for an actual agent acting through an interface.

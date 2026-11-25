@@ -15,13 +15,13 @@
     "python": "3.13.9"
   },
   "freshness_rule": "Invalid when any non-excluded repository source byte or path changes.",
-  "generated_at": "2026-09-26T02:54:54.251976+00:00",
-  "generation_id": "2cb3741e9401f9401346dadcb352242d",
+  "generated_at": "2026-11-25T15:20:16.272028+00:00",
+  "generation_id": "b1d78db92849e62ca6d6abf9fdc1a688",
   "git_scope": {
     "available": true,
     "ignored": 0,
-    "tracked_modified": 18,
-    "untracked": 14
+    "tracked_modified": 17,
+    "untracked": 4
   },
   "limitations": [
     "Structural pass does not prove implementation or project readiness.",
@@ -30,7 +30,7 @@
   ],
   "result": "PASS",
   "schema_version": "harness.validation-report.v1",
-  "source_fingerprint": "e1f2586d5222e9693eaddaf030deb6b901c0214b032582416f7853a3dc576b1a",
+  "source_fingerprint": "4150c76d2c6999e5a207f21430909e04d6a3a87f3410cfd03c1fde19fbb23bed",
   "task_and_decision_links": [],
   "validator_version": "1.0.0"
 }

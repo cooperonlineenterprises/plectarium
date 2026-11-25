@@ -46,8 +46,8 @@
     },
     {
       "path": "CHARTER.md",
-      "sha256": "35dc4fe7f6d5fd5301cf3ce2237e4afccc027f2d72e0a5724e269863a688dbe1",
-      "bytes": 2500,
+      "sha256": "7bccf1109e5bceccdb880b44135e8e578fcb0132349d73adf0f376a023a83da2",
+      "bytes": 2488,
       "classification": "normative"
     },
     {
@@ -70,8 +70,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "77d2bf92eed9d0f3a0a35bda2f8785fa8ce9e0c9b1052030077a3118468629a0",
-      "bytes": 2225,
+      "sha256": "28616350b1f6762f4b2ad4a50f291a68787f2be0902037ec527787fc8f402cb5",
+      "bytes": 2228,
       "classification": "project-context"
     },
     {
@@ -148,8 +148,8 @@
     },
     {
       "path": "agent/tasks/PLEC-CAT-001.md",
-      "sha256": "a77c4e70936e36bae3a1d7ef1d81e0f3299dee5ae237246bb24cf1ee172deb40",
-      "bytes": 606,
+      "sha256": "b42d18ab89514aaded5313e04c213a62ede36eefb8a13aa2820c1f7466f1b2c2",
+      "bytes": 742,
       "classification": "governance"
     },
     {
@@ -244,8 +244,8 @@
     },
     {
       "path": "agent/tasks/PLEC-UX-001.md",
-      "sha256": "25dd03366fcc5304e727c58b6326e1925562a363b8d8eb21ed1f818ed98b274b",
-      "bytes": 522,
+      "sha256": "44b5aacf9c098aaa113b9151ecd60558810e95d6c0cfbf8ab4c0eb21df863f96",
+      "bytes": 756,
       "classification": "governance"
     },
     {
@@ -376,14 +376,14 @@
     },
     {
       "path": "evals/release-gates.yaml",
-      "sha256": "2343f92e422cd33a526999de057a277163fc3a12ef5ea3fbd04cb6c8c7fb3922",
-      "bytes": 1906,
+      "sha256": "bbfebf794bcc0ff0a81d2d9de89be83192635a41f6657d89ca85f2be6705ea41",
+      "bytes": 1919,
       "classification": "machine-readable-normative"
     },
     {
       "path": "evals/test-catalog.yaml",
-      "sha256": "e1690a1c48f76c2b9a4b984a1a3e55e724a97ede2b4603a61a2b36f2f74d1db1",
-      "bytes": 4388,
+      "sha256": "091b0cc95bc631f1da38bbfa5d0f4c3c681fa996081967dda67a8871efd58883",
+      "bytes": 4614,
       "classification": "machine-readable-normative"
     },
     {
@@ -574,8 +574,8 @@
     },
     {
       "path": "spec/catalog-and-discovery.md",
-      "sha256": "de4f4e88a8653d601d37a0c327b5e347f4d4725389e993d1e565eedbe317a44a",
-      "bytes": 1730,
+      "sha256": "61e8aa7863069a9fa72b6b063b13bf842e070e2ce754505f994a516a21760519",
+      "bytes": 3002,
       "classification": "normative"
     },
     {
@@ -628,8 +628,8 @@
     },
     {
       "path": "spec/product-experience.md",
-      "sha256": "56efcfb229ac581a41af7525196da943d2fbc9676d3eef4fbd98e232accd587a",
-      "bytes": 1802,
+      "sha256": "c0fb0cc84ea5fa460bba2e4efbb6fa4de3798c53c264929fc187477547a57017",
+      "bytes": 2470,
       "classification": "normative"
     },
     {
@@ -754,8 +754,8 @@
     },
     {
       "path": "spec/terminology.md",
-      "sha256": "867553dd018d0f3c0232f88b173777f19ddf904bbf74515652befce3199e0ce5",
-      "bytes": 1812,
+      "sha256": "81c071da90bd0715f1511e72ad337ac77e207288855d103838cb4fe41ff30bf8",
+      "bytes": 2230,
       "classification": "normative"
     },
     {

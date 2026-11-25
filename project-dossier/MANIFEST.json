@@ -59,6 +59,11 @@
     },
     {
       "layer": "agent_harness",
+      "path": ".agent/decisions/DEC-0009-specialist-discovery.md",
+      "sha256": "51c6581dd0addeca5494930556fe5040c504a18122c482c01991391139bd75a0"
+    },
+    {
+      "layer": "agent_harness",
       "path": ".agent/decisions/README.md",
       "sha256": "321f2910e7e6256e00dad950baf69484dc8b777249d62e5f8f0aa84ac018e1c2"
     },
@@ -349,6 +354,11 @@
     },
     {
       "layer": "agent_harness",
+      "path": ".agent/evidence/EVD-0015-specialist-discovery.md",
+      "sha256": "705562e5f0c5eee44fa876a24feb0a91013f7998ee824ecffdaf9f1cbdb06b81"
+    },
+    {
+      "layer": "agent_harness",
       "path": ".agent/evidence/README.md",
       "sha256": "68138e16a1146373c40e760402e3da10f90969c38f2bd6371cf72bbeaa25439a"
     },
@@ -505,7 +515,7 @@
     {
       "layer": "agent_harness",
       "path": ".agent/state/current.json",
-      "sha256": "f112d1c357581aa02ca4a48136a10d07bccaa402261e7418317ffa16e37b304c"
+      "sha256": "19ad1d4a2b3bfe88e04adbe702b1c626663127fdd93821346e57e66ca40bb941"
     },
     {
       "layer": "agent_harness",
@@ -536,6 +546,11 @@
       "layer": "agent_harness",
       "path": ".agent/tasks/TASK-0005-contract-foundation.md",
       "sha256": "9a1ac4c5287a474b25344e159b0a591e7c4cc742f1abeb70c6a6b38519b9330b"
+    },
+    {
+      "layer": "agent_harness",
+      "path": ".agent/tasks/TASK-0008-specialist-discovery.md",
+      "sha256": "8762459ea6a791dee0e85ee1abd954678c396c05727c6c990f6cd4e67eb3d20e"
     },
     {
       "layer": "agent_harness",
@@ -660,7 +675,7 @@
     {
       "layer": "project_source",
       "path": "README.md",
-      "sha256": "a088b519ad1d62340773f33ebe441d443caf1580e8eb1e5be50138f6037a75a5"
+      "sha256": "21b18218314a84c01ad59271ac2043b1f0544937d5441478ba1b209afaf8a1b9"
     },
     {
       "layer": "project_source",
@@ -679,13 +694,18 @@
     },
     {
       "layer": "project_source",
+      "path": "docs/specialists.md",
+      "sha256": "6dae755c83edad9ec677f733e3a0415ef16afaf9e4a30a473543d2576fb179b9"
+    },
+    {
+      "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/ARCHITECTURE.md",
       "sha256": "f3c4032c393ad962d0d0ca32bc24293a771b0881f4a50513cbe0bd602282046e"
     },
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/CHARTER.md",
-      "sha256": "35dc4fe7f6d5fd5301cf3ce2237e4afccc027f2d72e0a5724e269863a688dbe1"
+      "sha256": "7bccf1109e5bceccdb880b44135e8e578fcb0132349d73adf0f376a023a83da2"
     },
     {
       "layer": "project_source",
@@ -705,17 +725,17 @@
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/PACKET-CHECKSUMS.sha256",
-      "sha256": "c16ce7794c1998899a0a39b97431962ca9cd656eb7909eaaac0b49f3a49d2c3d"
+      "sha256": "59f62261f11fb7f220304b0f5b223cb88ea0eb9530bf34159eaf8cf917b4148b"
     },
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/PACKET-MANIFEST.json",
-      "sha256": "b3775ca8db9e9d234dec89e5eaf3a8d3451df408aa66f9158836843851281cc5"
+      "sha256": "490c917e675304b6cc77a042d74b27ae4de80eed4355fe710ed37d9fd9da66bb"
     },
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/README.md",
-      "sha256": "77d2bf92eed9d0f3a0a35bda2f8785fa8ce9e0c9b1052030077a3118468629a0"
+      "sha256": "28616350b1f6762f4b2ad4a50f291a68787f2be0902037ec527787fc8f402cb5"
     },
     {
       "layer": "project_source",
@@ -780,7 +800,7 @@
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/agent/tasks/PLEC-CAT-001.md",
-      "sha256": "a77c4e70936e36bae3a1d7ef1d81e0f3299dee5ae237246bb24cf1ee172deb40"
+      "sha256": "b42d18ab89514aaded5313e04c213a62ede36eefb8a13aa2820c1f7466f1b2c2"
     },
     {
       "layer": "project_source",
@@ -860,7 +880,7 @@
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/agent/tasks/PLEC-UX-001.md",
-      "sha256": "25dd03366fcc5304e727c58b6326e1925562a363b8d8eb21ed1f818ed98b274b"
+      "sha256": "44b5aacf9c098aaa113b9151ecd60558810e95d6c0cfbf8ab4c0eb21df863f96"
     },
     {
       "layer": "project_source",
@@ -970,12 +990,12 @@
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/evals/release-gates.yaml",
-      "sha256": "2343f92e422cd33a526999de057a277163fc3a12ef5ea3fbd04cb6c8c7fb3922"
+      "sha256": "bbfebf794bcc0ff0a81d2d9de89be83192635a41f6657d89ca85f2be6705ea41"
     },
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/evals/test-catalog.yaml",
-      "sha256": "e1690a1c48f76c2b9a4b984a1a3e55e724a97ede2b4603a61a2b36f2f74d1db1"
+      "sha256": "091b0cc95bc631f1da38bbfa5d0f4c3c681fa996081967dda67a8871efd58883"
     },
     {
       "layer": "project_source",
@@ -1135,7 +1155,7 @@
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/spec/catalog-and-discovery.md",
-      "sha256": "de4f4e88a8653d601d37a0c327b5e347f4d4725389e993d1e565eedbe317a44a"
+      "sha256": "61e8aa7863069a9fa72b6b063b13bf842e070e2ce754505f994a516a21760519"
     },
     {
       "layer": "project_source",
@@ -1180,7 +1200,7 @@
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/spec/product-experience.md",
-      "sha256": "56efcfb229ac581a41af7525196da943d2fbc9676d3eef4fbd98e232accd587a"
+      "sha256": "c0fb0cc84ea5fa460bba2e4efbb6fa4de3798c53c264929fc187477547a57017"
     },
     {
       "layer": "project_source",
@@ -1285,7 +1305,7 @@
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/spec/terminology.md",
-      "sha256": "867553dd018d0f3c0232f88b173777f19ddf904bbf74515652befce3199e0ce5"
+      "sha256": "81c071da90bd0715f1511e72ad337ac77e207288855d103838cb4fe41ff30bf8"
     },
     {
       "layer": "project_source",
@@ -1483,10 +1503,10 @@
       "sha256": "f2a9bd9c3d0b46816e3e8789c4461f44068e73d7fbda52ffe089c21179173352"
     }
   ],
-  "generated_on": "2026-09-26T02:54:54.251976+00:00",
-  "generation_id": "2cb3741e9401f9401346dadcb352242d",
+  "generated_on": "2026-11-25T15:20:16.272028+00:00",
+  "generation_id": "b1d78db92849e62ca6d6abf9fdc1a688",
   "harness_kernel_version": "1.0.0",
   "profile": "high-assurance",
   "schema_version": "project-dossier.manifest.v1",
-  "source_fingerprint": "e1f2586d5222e9693eaddaf030deb6b901c0214b032582416f7853a3dc576b1a"
+  "source_fingerprint": "4150c76d2c6999e5a207f21430909e04d6a3a87f3410cfd03c1fde19fbb23bed"
 }

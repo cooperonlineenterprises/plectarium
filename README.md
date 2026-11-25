@@ -1,4 +1,8 @@
-# Plectarium suite — internal contract foundation
+# Plectarium
+
+Plectarium is a suite of specialist tools. [Choose a specialist by name or job](docs/specialists.md).
+
+## Internal contract foundation
 
 The suite now has a bounded internal Python contract/identity library. Its
 [operation and limits](docs/contract-foundation.md) describe strict offline

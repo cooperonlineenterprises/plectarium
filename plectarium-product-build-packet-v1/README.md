@@ -3,9 +3,7 @@
 **Packet version:** 1.0.0  
 **Status:** setup-only Product Constitution, Executable Specification, and AI Build Packet
 
-Plectarium provides one cohesive product experience, catalog, compatibility
-view, and optional control plane for independently usable specialist
-capabilities. It is part of the Octon ecosystem without requiring Octon or
+Plectarium is a suite of specialist tools. It provides a catalog, compatibility view and optional control plane for independently usable standalone capabilities. It is part of the Octon ecosystem without requiring Octon or
 inheriting its governance authority.
 
 This packet defines intended product behavior. It contains no product code,
