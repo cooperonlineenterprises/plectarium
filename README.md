@@ -8,6 +8,8 @@ slice. See [.agent/state/current.json](.agent/state/current.json) for current
 validation and review state. Later S1 semantics and the control plane remain
 unimplemented.
 
+The [specialist discovery guide](docs/specialists.md) links to Bozzie’s standalone pilot and the workspace catalog.
+
 ## Historical repository-foundation documentation
 
 # Plectarium

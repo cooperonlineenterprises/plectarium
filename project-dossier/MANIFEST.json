@@ -735,7 +735,7 @@
     {
       "layer": "project_source",
       "path": "README.md",
-      "sha256": "a088b519ad1d62340773f33ebe441d443caf1580e8eb1e5be50138f6037a75a5"
+      "sha256": "cd7da8dc5d4b86c6d510394e3cbcbd0e759ee134df3586c3661f8b4cdf22ef6c"
     },
     {
       "layer": "project_source",
@@ -756,6 +756,11 @@
       "layer": "project_source",
       "path": "docs/contract-foundation.md",
       "sha256": "f53dd5d77e1923da480253d70cbed88e2af571733cd8424abbd9f489a423f333"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/specialists.md",
+      "sha256": "1d2f18b04039f3e0b54bb2b3827f4578d87fa8808849519b73198bd112e2a67c"
     },
     {
       "layer": "project_source",
@@ -785,12 +790,12 @@
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/PACKET-CHECKSUMS.sha256",
-      "sha256": "c16ce7794c1998899a0a39b97431962ca9cd656eb7909eaaac0b49f3a49d2c3d"
+      "sha256": "a40c23e8239f04a454632780c1e0d915e0a712d6f8425441936be5cbf5509734"
     },
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/PACKET-MANIFEST.json",
-      "sha256": "b3775ca8db9e9d234dec89e5eaf3a8d3451df408aa66f9158836843851281cc5"
+      "sha256": "b9e65ccf54fdf3598d61435787d827cbd6217a1f3897e47e0f7e323bb1fc0b9f"
     },
     {
       "layer": "project_source",
@@ -1215,7 +1220,7 @@
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/spec/catalog-and-discovery.md",
-      "sha256": "de4f4e88a8653d601d37a0c327b5e347f4d4725389e993d1e565eedbe317a44a"
+      "sha256": "6ed6b77bdd92c23c434f133c65fca1c029bddea0f4042b5e3c86dc9367edcd24"
     },
     {
       "layer": "project_source",
@@ -1563,10 +1568,10 @@
       "sha256": "f2a9bd9c3d0b46816e3e8789c4461f44068e73d7fbda52ffe089c21179173352"
     }
   ],
-  "generated_on": "2026-09-27T20:27:44.895764+00:00",
-  "generation_id": "b741202f7783d020328ba17f3a3eb1c6",
+  "generated_on": "2026-11-30T02:53:19.966835+00:00",
+  "generation_id": "020da9708f89d2922fb408f05f77b292",
   "harness_kernel_version": "1.0.0",
   "profile": "high-assurance",
   "schema_version": "project-dossier.manifest.v1",
-  "source_fingerprint": "0719586b81d474dafcd1941a4b4708319510420a06a0021674aa0424879c4766"
+  "source_fingerprint": "f07c63e81e61ea6fc49394eeef50a62afb9c46d5c4e8c84be3b16f629b3d8017"
 }
