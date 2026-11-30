@@ -51,3 +51,7 @@ candidate, but a released BOM contains only exact versions and digests.
 
 The family repository does not own this support promise, and a workspace lock
 does not substitute for it.
+
+## Proposed ecosystem specialist discovery
+
+A search for `Bozzie`, `Bozzetta`, `Generative Design Intelligence`, or `browser games` can find the same proposed standalone pilot. Present **Bozzie · Generative Design Intelligence** and **Design and refine interactive websites, editing tools, and browser games**, then link to its owner. The suite BOM governs run availability. [Bozzie project](https://github.com/cooperonlineenterprises/bozzie)

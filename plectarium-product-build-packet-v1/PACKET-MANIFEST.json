@@ -574,8 +574,8 @@
     },
     {
       "path": "spec/catalog-and-discovery.md",
-      "sha256": "de4f4e88a8653d601d37a0c327b5e347f4d4725389e993d1e565eedbe317a44a",
-      "bytes": 1730,
+      "sha256": "6ed6b77bdd92c23c434f133c65fca1c029bddea0f4042b5e3c86dc9367edcd24",
+      "bytes": 2175,
       "classification": "normative"
     },
     {

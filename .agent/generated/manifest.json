@@ -1,7 +1,7 @@
 {
   "authority": "generated_non_authoritative_point_in_time",
-  "generated_at": "2026-09-27T20:27:44.895764+00:00",
-  "generation_id": "b741202f7783d020328ba17f3a3eb1c6",
+  "generated_at": "2026-11-30T02:53:19.966835+00:00",
+  "generation_id": "020da9708f89d2922fb408f05f77b292",
   "generator_version": "1.0.0",
   "limitations": [
     "Fingerprint proves declared byte identity, not correctness or authority.",
@@ -159,6 +159,7 @@
     "docs/authority-review.md",
     "docs/continuous-integration.md",
     "docs/contract-foundation.md",
+    "docs/specialists.md",
     "plectarium-product-build-packet-v1/ARCHITECTURE.md",
     "plectarium-product-build-packet-v1/CHARTER.md",
     "plectarium-product-build-packet-v1/DECISIONS.md",
@@ -322,5 +323,5 @@
     "tests/test_layout_guards.py"
   ],
   "schema_version": "harness.generated-manifest.v1",
-  "source_fingerprint": "0719586b81d474dafcd1941a4b4708319510420a06a0021674aa0424879c4766"
+  "source_fingerprint": "f07c63e81e61ea6fc49394eeef50a62afb9c46d5c4e8c84be3b16f629b3d8017"
 }
