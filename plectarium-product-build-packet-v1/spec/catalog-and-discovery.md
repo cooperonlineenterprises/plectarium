@@ -52,6 +52,10 @@ candidate, but a released BOM contains only exact versions and digests.
 The family repository does not own this support promise, and a workspace lock
 does not substitute for it.
 
-## Proposed ecosystem specialist discovery
+## Finding a specialist
 
-A search for `Bozzie`, `Bozzetta`, `Generative Design Intelligence`, or `browser games` can find the same proposed standalone pilot. Present **Bozzie · Generative Design Intelligence** and **Design and refine interactive websites, editing tools, and browser games**, then link to its owner. The suite BOM governs run availability. [Bozzie project](https://github.com/cooperonlineenterprises/bozzie)
+Each choice in the web catalog, onboarding flow, CLI list/help, search suggestions or conversational disambiguation presents the character name and a verb-led job together. Index both for case-insensitive search, with the functional catalog title and searchable description as additional display metadata. A returning user can use a familiar name directly. The accessible name includes the job. Discovering a proposed ecosystem project can lead to its documentation; enabling a run requires the exact supported coordinate and applicable authority.
+
+For the planned picker, searching `Iris` or `browser behavior` returns **Iris · Verify UI and browser behavior**. Searching `approaches` returns **Eupora · Explore possible approaches**. Searching `priorities` returns **Gnomia · Weigh options against your priorities**. A search for `Bozzie`, the former name `Bozzetta`, `Generative Design Intelligence`, or `browser games` finds the same proposed pilot, displays **Bozzie · Generative Design Intelligence** with the job **Design and refine interactive websites, editing tools, and browser games**, and links to its owner. The suite BOM governs run availability.
+
+Keep `family_id`, `capability_id`, version, digest and operation identifiers stable. Indexing display copy produces no machine alias, installation, support assertion or approval.

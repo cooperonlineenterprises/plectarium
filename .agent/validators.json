@@ -60,6 +60,26 @@
       "writes": [
         "stdout_only"
       ]
+    },
+    "design_check": {
+      "run": "python3 -I -B scripts/validate_design_pass.py --family-root ../../plectarium-family/repo",
+      "writes": [],
+      "limitations": [
+        "Structural coverage and navigation only; substantive option/adoption review remains separate"
+      ]
+    },
+    "design_register_refresh": {
+      "run": "python3 -I -B scripts/validate_design_pass.py --family-root ../../plectarium-family/repo --render-register-view",
+      "writes": [
+        "docs/architecture/2026-09-26/question-register.md"
+      ]
+    },
+    "architecture_verification_check": {
+      "run": "python3 -I -B scripts/validate_design_pass.py --family-root ../../plectarium-family/repo --verification",
+      "writes": [],
+      "limitations": [
+        "Review/document coverage and preserved byte checks only; no runtime qualification"
+      ]
     }
   },
   "required_core_checks": [

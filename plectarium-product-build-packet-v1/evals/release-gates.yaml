@@ -51,7 +51,7 @@ gates:
   - id: GATE-UX
     status: unassessed
     required_for_v1: true
-    tests: [TEST-UX-001, TEST-UX-002]
+    tests: [TEST-UX-001, TEST-UX-002, TEST-UX-003]
   - id: GATE-SLO
     status: unassessed
     required_for_v1: true

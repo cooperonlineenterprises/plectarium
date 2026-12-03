@@ -31,6 +31,7 @@ tests:
   - {id: TEST-RES-002, kind: recovery, claim: Migration backup restore preserve identity authorization revisions fencing and audit.}
   - {id: TEST-UX-001, kind: accessibility, claim: Critical approval and completion meaning is perceivable without color hover animation or character imagery.}
   - {id: TEST-UX-002, kind: security, claim: Malicious result content and partial unknown states render safely and truthfully.}
+  - {id: TEST-UX-003, kind: acceptance, claim: Web onboarding CLI help and conversation expose searchable character and job together while proposed entries preserve support status and results name the actual approval issuer.}
   - {id: TEST-SLO-001, kind: performance, claim: Accepted SLOs derive from measured workload capacity error-budget and recovery evidence.}
   - {id: TEST-SUPPLY-001, kind: supply_chain, claim: Distribution is reproducible and carries exact SBOM provenance checksums and required signatures.}
   - {id: TEST-RELEASE-001, kind: review, claim: Every required gate is current and all exceptions limitations and external effects are approved and explicit.}

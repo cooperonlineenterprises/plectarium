@@ -1,0 +1,706 @@
+{
+  "schema_version": "plectarium.architecture-source-ledger.v1",
+  "recorded_at_utc": "2026-09-26T23:44:41.477942+00:00",
+  "scope": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "OQ-001",
+    "OQ-008"
+  ],
+  "purpose": "Point-in-time local source identities for workflow-options.md; hashes identify inspected source bytes, not product qualification or trust.",
+  "limitations": [
+    "Local HEAD is not a live remote check.",
+    "Current-state records are observations and may change independently after this pass.",
+    "Packet fixtures are synthetic specification examples, not released artifact coordinates.",
+    "Test code was inspected; no capability tests were executed by this investigation.",
+    "Family consumer pins were not updated."
+  ],
+  "repositories": [
+    {
+      "repository": "plectarium",
+      "head_observed": "47181c370ebfd4fcd47177f169d192910c49fd32",
+      "packet": "plectarium-product-build-packet-v1"
+    },
+    {
+      "repository": "plectarium-family",
+      "head_observed": "f6e9541356100084b51cb16ada36b8f530cc07d6",
+      "packet": "standalone-capability-family-packet-v1"
+    },
+    {
+      "repository": "verity",
+      "head_observed": "33090d8435043d932e49e887823e5e483ee6cf31",
+      "packet": "verity-codebase-intelligence-build-packet-v1"
+    },
+    {
+      "repository": "titra",
+      "head_observed": "81ab475e0160cc88576cf0c6a8a5630cb6fd7077",
+      "packet": "titra-verification-assurance-build-packet-v1"
+    },
+    {
+      "repository": "ortha",
+      "head_observed": "8e3e1ea675bbcd3cdb02102f294c850ffd1a5dc9",
+      "packet": "ortha-specification-conformance-build-packet-v1"
+    },
+    {
+      "repository": "genea",
+      "head_observed": "b0440f0f8115007b9c5861af30db42d1d0a55126",
+      "packet": "genea-supply-chain-intelligence-build-packet-v1"
+    },
+    {
+      "repository": "sibyl",
+      "head_observed": "05b8fdc4dd1080b99de35030092b5e6ecfa4eede",
+      "packet": "sibyl-release-assurance-build-packet-v1"
+    }
+  ],
+  "local_sources": [
+    {
+      "repository": "plectarium",
+      "path": "AGENTS.md",
+      "sha256": "cf86db113622a0e389e982c4681995ad5e8b25a94c3d502ca6d67e9f6ece43ce",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": ".agent/state/current.json",
+      "sha256": "110862c1ec8f4d995fd47756950402132915f68bc850b9fbe937c5550fd60bb5",
+      "worktree_status_at_recording": "M .agent/state/current.json"
+    },
+    {
+      "repository": "plectarium",
+      "path": ".agent/decisions/DEC-0002-suite-boundary-and-family-consumption.md",
+      "sha256": "0d0a0ce0b5340043614f0ae3771ec89006838e4b017825f9ea48fcc9f325bd65",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": ".agent/decisions/DEC-0003-internal-contract-foundation.md",
+      "sha256": "5cb0d6f0cf820af6823b894be6ae764b92c72dcd89dcaa67c407c77412610baf",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": ".agent/decisions/DEC-0004-required-format-runtime.md",
+      "sha256": "c069c21691ccf94f565e63945b965c97a69b9d1736248806aeeaab772bfee937",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "docs/contract-foundation.md",
+      "sha256": "f53dd5d77e1923da480253d70cbed88e2af571733cd8424abbd9f489a423f333",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "src/plectarium_contracts/contracts.py",
+      "sha256": "15ed36f5d89ddc9aa7effc0334a47cdcd2c3dab3c44b514e61e10a1046fa0def",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/CHARTER.md",
+      "sha256": "35dc4fe7f6d5fd5301cf3ce2237e4afccc027f2d72e0a5724e269863a688dbe1",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/ARCHITECTURE.md",
+      "sha256": "f3c4032c393ad962d0d0ca32bc24293a771b0881f4a50513cbe0bd602282046e",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/ROADMAP.md",
+      "sha256": "52224aa0aa97bf8464c8fcf7e4ee47d483f9a3854ef5030b692727c985f9388f",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/RELEASE-CRITERIA.md",
+      "sha256": "9b8e84d1b100f5fb1f6c4134f7961cf3ea04b8300bfe278dcaeba3ab80deacb7",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/OPEN-QUESTIONS.md",
+      "sha256": "81f267c72a6413a40a3a83265b032eb59cd071a317a4b88137d9151e4de5169e",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/design/decisions.yaml",
+      "sha256": "de63bf666c3ce3537e7371a0d2fcba8e0b8ec51442bb215d052b13328f4ba482",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/design/adr/ADR-003.md",
+      "sha256": "beb8fa762e6fcea79859dac4b3e10d1c8d6a64cbddb0bbe4fb279f8f67edb46f",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/spec/invariants.md",
+      "sha256": "f4416e35925044af78cf909c565867edaafaf1275770c7adacbf613b46988627",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/spec/product-experience.md",
+      "sha256": "56efcfb229ac581a41af7525196da943d2fbc9676d3eef4fbd98e232accd587a",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/spec/request-plan-and-approval.md",
+      "sha256": "32ce9dda28156baf7bde1e14e5b4771844da10b3b24ad3bc956a74dff0eab9ef",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/spec/job-lifecycle.md",
+      "sha256": "27ee4bb5c8f42f2876e458cd07b74aa7994b4d0bf970bddd1bacc0dc98eca66d",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/spec/failure-recovery-and-idempotency.md",
+      "sha256": "8a4378f6724aed923602bb2469b3198999a14dc0c186d56d171b8585d8646575",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/spec/deployment-modes.md",
+      "sha256": "d36ec4d5761912d78b60fdea2ac8205afed7c246c8e91c047541b83ef179da66",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/spec/catalog-and-discovery.md",
+      "sha256": "de4f4e88a8653d601d37a0c327b5e347f4d4725389e993d1e565eedbe317a44a",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/spec/artifact-result-provenance.md",
+      "sha256": "94f4e4913268ce7e3b31f29d59bfe84e857b5bc81f472c0aea60f4e952edf280",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/spec/family-contract-profile.md",
+      "sha256": "1976b675dd7882041eb859a1d243db456032a95675308d85797c2acc81659183",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/spec/operations-slos-and-migrations.md",
+      "sha256": "62d39848facaa4209b586ffaed62a988d23e29f6a3cf717bfb3ab4cc01a49f75",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/spec/schemas/result-record.schema.json",
+      "sha256": "ad03df646ea694ea1b5a0c20c38869bbc62faa829b32c185c923388e4476face",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/spec/schemas/request-plan-binding.schema.json",
+      "sha256": "94a050f47857f87fc62748300cfcc00c6bf3b0090a3d74c683364cbff850fae2",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium",
+      "path": "plectarium-product-build-packet-v1/fixtures/schema/suite-bom.valid.json",
+      "sha256": "62e6d659ee2fdb9670a767c97a8d5abfd231bd1ac01b2a458ebd69de6d08071b",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": "AGENTS.md",
+      "sha256": "6fc89b1d70168b959d87041c094262c75e04679260f9493d63a7382d3c865647",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": ".agent/state/current.json",
+      "sha256": "9199f79c3ce7f8de9a72bcda7f9f3a46f27c786ce8d5d6d9f5e042598d4aa45a",
+      "worktree_status_at_recording": "M .agent/state/current.json"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": ".agent/decisions/DEC-0002-three-capability-no-promotion.md",
+      "sha256": "865302eb1cd7760e097c05663ba17e5222dbed08535918513917d4933bcc5752",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": ".agent/decisions/DEC-0003-successor-sequencing-profile.md",
+      "sha256": "c9b9c40cece9de41612c2c518331174b3d593ac3a82f6db097b9e5be112a662c",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": ".agent/decisions/DEC-0004-checkpoint-lock-erratum.md",
+      "sha256": "72716abe494db298a621fe2dfed1d8117e76b385e2e0e6a6cf7ae97a12ea93da",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": "standalone-capability-family-packet-v1/ARCHITECTURE.md",
+      "sha256": "d91719dd7e23afc4de1cae1e8033c3c4cbf130ded88e70fa6c0018e88ea1738e",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": "standalone-capability-family-packet-v1/OPEN-QUESTIONS.md",
+      "sha256": "0710e1189038874408bb842cbb6158c89aa584e25ded9f4fae003904c792e44d",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": "standalone-capability-family-packet-v1/design/decisions.yaml",
+      "sha256": "44fcaf08d8589ab860c5653b4f547ceb375ea054c291029b1d16e96e90e461c8",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": "standalone-capability-family-packet-v1/agent/authority.md",
+      "sha256": "efa53ff44e989ef8ca92e3ae65aefbaab53b1e23eef0e8bb4bb1cc460d3e0feb",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": "standalone-capability-family-packet-v1/agent/change-control.md",
+      "sha256": "3e027739b94d9fc44ed0b39bd8da0cfa023db6ab5048f5ddf3191d5ebd0d170a",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": "standalone-capability-family-packet-v1/spec/family-invariants.md",
+      "sha256": "5fff35216cf60ca992e8b29f8c12956b1c51f4421e28313295f24803e273f3a4",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": "standalone-capability-family-packet-v1/spec/imported-evidence.md",
+      "sha256": "de481ac54de73a2e389797ad21419300da433a3788c7e687b9a4f20776af063e",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": "standalone-capability-family-packet-v1/spec/interface-conventions.md",
+      "sha256": "2d7761731a38966bd20d3ee74bc20051ccd4ccb0431bfd310c5827b27d31ca75",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": "standalone-capability-family-packet-v1/spec/completion-conventions.md",
+      "sha256": "335bffcf8632e633cc8313615b9096181cd8abe62b50494777f0e73d7332ca41",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": "standalone-capability-family-packet-v1/spec/evidence-conventions.md",
+      "sha256": "f4170de4768445565dd50a8caeb5eead2f07064e10828d79cb87a4ae9914792a",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": "standalone-capability-family-packet-v1/spec/result-envelope.md",
+      "sha256": "f0ba39368ad66f029ea00d8bf4e72eaf0a415108a4a62bb4b3b65420acca78ab",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": "standalone-capability-family-packet-v1/spec/planning-conventions.md",
+      "sha256": "76f8f7c24714a6b7f101c5c9fff52718f303ad95559ae54a8cd6ca723fc02878",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": "standalone-capability-family-packet-v1/spec/schemas/result-reference.v0.schema.json",
+      "sha256": "37b9a1401cb3fae49a301c55fd82840d91907784f5f682742b517ff1e1f949a5",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "plectarium-family",
+      "path": "standalone-capability-family-packet-v1/spec/schemas/result-envelope.v0.schema.json",
+      "sha256": "3305a484ed96e5475fed3a16cb98050ed36fde0946fee1d4c4565737ad88ded6",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "verity",
+      "path": "AGENTS.md",
+      "sha256": "2baa21593c5c746eca7dc75ff1c239330b9a80dfefb854268dbac3c7ce2de23c",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "verity",
+      "path": ".agent/state/current.json",
+      "sha256": "0e5f5721597edd03cb7ade47377e43d79b129c1e66bc22253a5f5d8424496888",
+      "worktree_status_at_recording": "M .agent/state/current.json"
+    },
+    {
+      "repository": "verity",
+      "path": "src/lib.rs",
+      "sha256": "b02ff7f53ca44cfc676916730145f4dd244aea837114291b556e0f86c1ba8715",
+      "worktree_status_at_recording": "M src/lib.rs"
+    },
+    {
+      "repository": "verity",
+      "path": "verity-codebase-intelligence-build-packet-v1/CHARTER.md",
+      "sha256": "8b7968b56e8c21bd95fee630f7ee050d2581228044e04637649e8a8bc04a0437",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "verity",
+      "path": "verity-codebase-intelligence-build-packet-v1/spec/repository-identity.md",
+      "sha256": "0c615e9f97fa5cbf07f3ff72308b256bc1c626c8b010990378093eb25bb33b62",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "verity",
+      "path": "verity-codebase-intelligence-build-packet-v1/fixtures/README.md",
+      "sha256": "be051738df54bf1560eebfb6d97953d977ea8c507715c767d9be29989accd2d3",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "titra",
+      "path": "AGENTS.md",
+      "sha256": "54b3b33c97019029315fc60b2121364e4ac5ce592a2b077a485d100582b41ce4",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "titra",
+      "path": ".agent/state/current.json",
+      "sha256": "bfb342d8ffff8d4dd099dbfd89e991d9e8cac50ddf998e8527575a84f7e4b324",
+      "worktree_status_at_recording": "M .agent/state/current.json"
+    },
+    {
+      "repository": "titra",
+      "path": "README.md",
+      "sha256": "d0268b81c025972669560a9144b0858bb86e77924d0a9ed4c1088bafe0cb4b69",
+      "worktree_status_at_recording": "M README.md"
+    },
+    {
+      "repository": "titra",
+      "path": "docs/first-milestone.md",
+      "sha256": "1a99e6b1629e27251f940a32dbd72d3d1694f40e411869777f85462ca40f7ac8",
+      "worktree_status_at_recording": "?? docs/first-milestone.md"
+    },
+    {
+      "repository": "titra",
+      "path": "titra/__main__.py",
+      "sha256": "a7c9f9dc3f99a6d7113227381dcbe9e902e78a8576e91357955747e236197e8e",
+      "worktree_status_at_recording": "?? titra/__main__.py"
+    },
+    {
+      "repository": "titra",
+      "path": "tests/helpers.py",
+      "sha256": "07e0b7897f7bd34cacef7fed5ed75ba8cbc67d902cf4ccf1c366c75610d3dda7",
+      "worktree_status_at_recording": "?? tests/helpers.py"
+    },
+    {
+      "repository": "titra",
+      "path": "tests/test_execution.py",
+      "sha256": "c768f2367ae1b267f81d01637bcc6a4bfa6bc5417c440f4e31d14c1675f34f8c",
+      "worktree_status_at_recording": "?? tests/test_execution.py"
+    },
+    {
+      "repository": "titra",
+      "path": "tests/test_bundle.py",
+      "sha256": "01d31c24752b3ed2254937f71beac8598279821edd365c0f4f830c491c1dd0c4",
+      "worktree_status_at_recording": "?? tests/test_bundle.py"
+    },
+    {
+      "repository": "titra",
+      "path": "titra-verification-assurance-build-packet-v1/CHARTER.md",
+      "sha256": "839f366e744284d15eb4fd540a4798799cebfb964fec70dd9898f204444002f3",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "titra",
+      "path": "titra-verification-assurance-build-packet-v1/spec/subject-and-scope.md",
+      "sha256": "f5c3721d58b3f3c4db3e5f4d1c2b5c749fb1bf2837eb0ac211f6d1ab05c4edea",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "titra",
+      "path": "titra-verification-assurance-build-packet-v1/spec/imported-results.md",
+      "sha256": "1b99c27a75b3fb75ab51bd11d9017c6e01018e228f7ec931d79340191599a71a",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "titra",
+      "path": "titra-verification-assurance-build-packet-v1/fixtures/README.md",
+      "sha256": "ebf29ed28e32bfc26a293d6d5d69575857d5cf5894caa06f697a6bffad1f5e35",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "ortha",
+      "path": "AGENTS.md",
+      "sha256": "fd74a6c6715e2b7a5ed01c6402a40c056eb1abc4b9f0940546fba34440701919",
+      "worktree_status_at_recording": "M AGENTS.md"
+    },
+    {
+      "repository": "ortha",
+      "path": ".agent/state/current.json",
+      "sha256": "73a71e6973de39cb315987332bf4b38b43d8f551c105574de3294af665fd881c",
+      "worktree_status_at_recording": "M .agent/state/current.json"
+    },
+    {
+      "repository": "ortha",
+      "path": "ortha-specification-conformance-build-packet-v1/CHARTER.md",
+      "sha256": "75e51f5372fd7e31ad8c4a4e16a4448e2a768d8dc291a3d7ea8f85f37b28f9c9",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "ortha",
+      "path": "ortha-specification-conformance-build-packet-v1/spec/subject-and-scope.md",
+      "sha256": "e171a07012065c03e497218b09e9885cb0830ef4c55b966fd8cb48dd4b0d737d",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "ortha",
+      "path": "ortha-specification-conformance-build-packet-v1/spec/imported-results.md",
+      "sha256": "713243b336e3ab6ca52ddb851a7d47e3dc17b2eb1e4527adf0235823996f532d",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "ortha",
+      "path": "ortha-specification-conformance-build-packet-v1/fixtures/README.md",
+      "sha256": "b895d2ba0c4e5b452b89377c3f45770e77bf64b176a8efbbce00024787ffa655",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "ortha",
+      "path": "ortha-specification-conformance-build-packet-v1/fixtures/index.yaml",
+      "sha256": "20e93e1e4ca29bd0796a4386d1d0ea8fb0d775ef254199f3e60a851fda2fc1d4",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "ortha",
+      "path": "ortha-specification-conformance-build-packet-v1/fixtures/schema/imported-partial.valid.json",
+      "sha256": "801e8fec13098b3318bdadb8104bcfa58bda94fa940ec5b1107b7c68aa89cfc1",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "ortha",
+      "path": "ortha-specification-conformance-build-packet-v1/fixtures/schema/imported-stale.valid.json",
+      "sha256": "da0206b2ac672c9aca90db122c43b1e8efc3ed40a6ffc2172294201614f20341",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "ortha",
+      "path": "ortha-specification-conformance-build-packet-v1/fixtures/schema/imported-incompatible.valid.json",
+      "sha256": "8f3db666f0854d765a7f213a82b0a32bd36867d2d413dd197bec42f4fe622785",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "ortha",
+      "path": "ortha-specification-conformance-build-packet-v1/fixtures/schema/imported-subject-mismatch.invalid.json",
+      "sha256": "dcb31ab0cc440fac944814c7ed3a8d8ac2472eec2eafb5a8c022db8f0d47faf2",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "ortha",
+      "path": "ortha-specification-conformance-build-packet-v1/fixtures/schema/authority-graph-cycle.invalid.json",
+      "sha256": "fabeabd76811a6705886af40725025465342bdbc22aa2f3f936cf3383e6b9ebd",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "ortha",
+      "path": "ortha-specification-conformance-build-packet-v1/fixtures/schema/imported-provenance-loss.invalid.json",
+      "sha256": "a145f67774be33e75fe70a158261535589a1f545f644735d8285667a111bd8c0",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "genea",
+      "path": "AGENTS.md",
+      "sha256": "7ae2507f2944d51d2b62fe162a089da7db2c85c066a8b7c08bd37d077278e078",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "genea",
+      "path": ".agent/state/current.json",
+      "sha256": "abe2a50cd24c83bb6f90f713252dda9fb70a9f92a5cf1181002352db3ffbb0e7",
+      "worktree_status_at_recording": "M .agent/state/current.json"
+    },
+    {
+      "repository": "genea",
+      "path": "genea-supply-chain-intelligence-build-packet-v1/CHARTER.md",
+      "sha256": "854a0aafc6ff982e3b588984c6b2a363b27d4004968230b772a562c125924bbf",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "genea",
+      "path": "genea-supply-chain-intelligence-build-packet-v1/spec/subject-identity-and-scope.md",
+      "sha256": "f43e1fda86037645888905cb587e46235b4255c70ef7a41ea1065a3f03c74fff",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "genea",
+      "path": "genea-supply-chain-intelligence-build-packet-v1/spec/cache-reuse-and-freshness.md",
+      "sha256": "b0b57669affba5453b7c03a5473bb9def40add506eb86b0513514097b546a037",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "genea",
+      "path": "genea-supply-chain-intelligence-build-packet-v1/fixtures/README.md",
+      "sha256": "96bcd6ce7984ae88df1805694c08dd9e8451c66aeea11159209771f093feb55e",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "sibyl",
+      "path": "AGENTS.md",
+      "sha256": "38993430d5a98ccf45b6d46ff9a31861ab890810433c61c7fe47b4bfa2ef2cc6",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "sibyl",
+      "path": ".agent/state/current.json",
+      "sha256": "c302fcd68c33e9292ac4eaa49ef5ab51fabec3bbdd5244e9395ea49932ef1782",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "sibyl",
+      "path": "sibyl-release-assurance-build-packet-v1/CHARTER.md",
+      "sha256": "fb0b21a033c63f5f97b4bdc6fc5d478027f39367eebee9e2c4210bd0587f9b40",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "sibyl",
+      "path": "sibyl-release-assurance-build-packet-v1/ARCHITECTURE.md",
+      "sha256": "15899f8c16f13f5064d2fe4c862b04a00cd797ffcaf80e2109ff41faf8c0a054",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "sibyl",
+      "path": "sibyl-release-assurance-build-packet-v1/spec/subject-and-scope.md",
+      "sha256": "4b4eae3dc702ca2616274b78c4f77bb3615e24a0fb5aa776092eb0b1ff8512d5",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "sibyl",
+      "path": "sibyl-release-assurance-build-packet-v1/spec/imported-results.md",
+      "sha256": "d06c48624f02e14739294d85f9216ff3375b46d91302e785832f3c7f6476f4a1",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "sibyl",
+      "path": "sibyl-release-assurance-build-packet-v1/spec/cache-reuse-and-freshness.md",
+      "sha256": "7bdbd4175415d4c59c80f5a611ca573e6c523d235366c2ea8b16f8d62fa38131",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "sibyl",
+      "path": "sibyl-release-assurance-build-packet-v1/spec/criteria-evidence-model.md",
+      "sha256": "5fe1a94bf4b608b5357d32f43fea08af13c3ea18adeb5c02411561c6ca9ffaba",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "sibyl",
+      "path": "sibyl-release-assurance-build-packet-v1/fixtures/README.md",
+      "sha256": "ec2de6b456e13a60341f2e2be8ba998a33a3dd47789b84f2de4d26e8ca7b4c19",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "sibyl",
+      "path": "sibyl-release-assurance-build-packet-v1/fixtures/index.yaml",
+      "sha256": "807b1c136fcb31acbd79d7118622fcef6acdd712d714db3c370588bb4f1310b2",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "sibyl",
+      "path": "sibyl-release-assurance-build-packet-v1/fixtures/imports/invalid-candidate-mismatch.json",
+      "sha256": "b72dc45b40d88a1ece841309918d698c42656ce35acaa7648b3ff63bc18adbbc",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "sibyl",
+      "path": "sibyl-release-assurance-build-packet-v1/fixtures/criteria/invalid-satisfied-stale.json",
+      "sha256": "a0ebc69ca2ab1f35ac152ab71d2a02f9b20e14ec5ed5083ddbde749e534aa985",
+      "worktree_status_at_recording": "clean"
+    },
+    {
+      "repository": "sibyl",
+      "path": "sibyl-release-assurance-build-packet-v1/fixtures/completion/invalid-complete-missing.json",
+      "sha256": "5059fec028feae5baf5dc4cb6b69c124f47786ccd764c2932ad7a262355797b1",
+      "worktree_status_at_recording": "clean"
+    }
+  ],
+  "web_sources": [
+    {
+      "id": "WF-WEB-01",
+      "url": "https://packaging.python.org/en/latest/specifications/name-normalization/",
+      "accessed_date": "2026-09-26",
+      "authority": "PyPA official packaging specification",
+      "claim": "Package lookup names are normalized to lowercase and runs of hyphen, underscore and dot collapse to a hyphen.",
+      "limit": "Does not establish availability, publisher control, or a chosen distribution format."
+    },
+    {
+      "id": "WF-WEB-02",
+      "url": "https://docs.npmjs.com/cli/v11/using-npm/scope/",
+      "accessed_date": "2026-09-26",
+      "authority": "npm official documentation",
+      "claim": "Scopes belong to a user or organization and qualify package names; publishing to an organization requires appropriate ownership/permissions.",
+      "limit": "No scope ownership or registry account was verified or changed."
+    }
+  ],
+  "registry_observations": [
+    {
+      "url": "https://pypi.org/pypi/plectarium/json",
+      "observed_date": "2026-09-26",
+      "method": "Unauthenticated HTTPS GET via Python urllib.request; no mutation",
+      "http_status": 404,
+      "body_excerpt": {
+        "message": "Not Found"
+      },
+      "inference": "No public exact-name package record returned by this endpoint at observation time.",
+      "limitations": [
+        "Not a reservation or verified ownership.",
+        "Not proof of future availability or command/PATH collision absence.",
+        "No legal/IP or trademark clearance claim."
+      ]
+    },
+    {
+      "url": "https://registry.npmjs.org/plectarium",
+      "observed_date": "2026-09-26",
+      "method": "Unauthenticated HTTPS GET via Python urllib.request; no mutation",
+      "http_status": 404,
+      "body_excerpt": {
+        "error": "Not found"
+      },
+      "inference": "No public exact-name package record returned by this endpoint at observation time.",
+      "limitations": [
+        "Not a reservation or verified ownership.",
+        "Not proof of future availability or command/PATH collision absence.",
+        "No legal/IP or trademark clearance claim."
+      ]
+    },
+    {
+      "url": "https://crates.io/api/v1/crates/plectarium",
+      "observed_date": "2026-09-26",
+      "method": "Unauthenticated HTTPS GET via Python urllib.request; no mutation",
+      "http_status": 404,
+      "body_excerpt": {
+        "errors": [
+          {
+            "detail": "crate `plectarium` does not exist"
+          }
+        ]
+      },
+      "inference": "No public exact-name package record returned by this endpoint at observation time.",
+      "limitations": [
+        "Not a reservation or verified ownership.",
+        "Not proof of future availability or command/PATH collision absence.",
+        "No legal/IP or trademark clearance claim."
+      ]
+    }
+  ]
+}

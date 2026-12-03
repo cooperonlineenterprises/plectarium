@@ -1,4 +1,8 @@
-# Plectarium suite — internal contract foundation
+# Plectarium
+
+Plectarium is a suite of specialist tools. [Choose a specialist by name or job](docs/specialists.md).
+
+## Internal contract foundation
 
 The suite now has a bounded internal Python contract/identity library. Its
 [operation and limits](docs/contract-foundation.md) describe strict offline
@@ -7,8 +11,6 @@ parsing, schema pins, canonical receipts and explicit migration hooks. The
 slice. See [.agent/state/current.json](.agent/state/current.json) for current
 validation and review state. Later S1 semantics and the control plane remain
 unimplemented.
-
-The [specialist discovery guide](docs/specialists.md) links to Bozzie’s standalone pilot and the workspace catalog.
 
 ## Historical repository-foundation documentation
 
@@ -47,3 +49,12 @@ release readiness.
 The setup-only validation sequence uses the generated harness plus the
 already-configured Python 3.14 packet runtime recorded in
 `.agent/validators.json`; no dependency installation is implied or authorized.
+
+## Architecture decision pass
+
+See [suite decisions, coverage and follow-up](docs/architecture/2026-09-26/README.md)
+for the 2026-09-26 local design pass. Adoption, implementation and qualification
+are recorded separately; existing schema versions and consumer pins are preserved.
+
+Independent verification and finding-based corrections are recorded in
+[the verification handoff](docs/architecture/2026-09-26/verification/README.md).

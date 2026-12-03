@@ -1,7 +1,7 @@
 {
   "schema_version": "harness.current-state.v1",
   "project_slug": "plectarium",
-  "updated_at": "2026-09-27",
+  "updated_at": "2026-12-03",
   "authority": "Compact operational view derived from authoritative task, decision, and evidence records. This file does not grant permission.",
   "adoption_status": "adopted_local_foundation",
   "active_tasks": [
@@ -11,25 +11,33 @@
     "DEC-0001",
     "DEC-0002",
     "DEC-0003",
-    "DEC-0004"
+    "DEC-0004",
+    "DEC-0005",
+    "DEC-0006",
+    "DEC-0007",
+    "DEC-0008",
+    "DEC-0009"
   ],
   "fresh_evidence": [
+    "EVD-0014",
     "EVD-0017",
     "EVD-0018",
-    "EVD-0019"
+    "EVD-0019",
+    "EVD-0020"
   ],
   "blocked_by": [],
   "pending_gates": [
-    "final_candidate_required_check",
-    "protected_pr1_integration",
+    "exact_protocol_and_runtime_qualification_remain_separate_from_completed_design_verification",
     "remote_main_post_merge_validation"
   ],
-  "next_action": "Revalidate the final metadata checkpoint, mark PR #1 ready and merge its exact head through protect-main, then retain remote-main and post-merge CI receipts before closing TASK-0008.",
-  "external_effects_authorized": true,
-  "external_effect_scope": "Current TASK-0008 resume only: public-HTTPS CI updates, scoped push/validation, the required-check ruleset amendment and protected merge commit of PR #1. No general autonomous merging, deployments, releases, billing or added spending.",
-  "external_effects_observed": "Candidate 227b737 passed all hosted jobs. protect-main now requires GitHub Actions app 15368 context required with strict up-to-date checks; all other controls were read back unchanged. No merge or task closure yet.",
+  "next_action": "Use TEST-UX-003 when implementing specialist selection and keep the exact-coordinate support decision separate. Independent architecture verification is complete. Scope the next owner task through docs/architecture/2026-09-26/verification/follow-up.md (suite) or verification/README.md (family); retain all implementation, contract, pilot and external-owner gates. Close TASK-0008 once remote-main post-merge CI receipts are recorded.",
+  "external_effects_authorized": false,
+  "external_effect_scope": "No standing external mutation; current sync PR reconciles local main with origin/main through protect-main required CI.",
+  "external_effects_observed": "Public primary-source reads; local architecture decision pass, specialist discovery, and origin/main CI workflow reconciled.",
   "limitations": [
-    "CI is scoped repository validation, not product readiness or autonomous integration.",
-    "The original checkout retains unrelated uncommitted architecture work."
+    "Design corrections adopted and independently rechecked; implementation and qualification are not established.",
+    "Schema bytes, immutable pins and product code preserved.",
+    "Unresolved owner/pilot/evidence work has a concrete prioritized handoff.",
+    "CI is scoped repository validation, not product readiness or autonomous integration."
   ]
 }

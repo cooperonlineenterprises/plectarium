@@ -5,9 +5,7 @@
 
 ## Purpose
 
-Plectarium gives people and organizations a coherent way to discover, select,
-authorize, run, inspect, compare, retain, and verify independently versioned
-specialist capabilities without turning those capabilities into one engine.
+Plectarium is a suite of specialist tools. People discover and choose a specialist by name or job, then authorize, run, inspect, compare, retain and verify operations of independently versioned standalone capabilities.
 
 ## Users
 

@@ -27,5 +27,7 @@ scope and consequences without duplicating normative specifications.
 | PLEC-020 | ESTABLISHED | AI/readiness | Neither AI nor structural setup is authority or product proof. |
 | PLEC-021 | ACCEPTED | Internal contracts | Exact offline registry and versioned bounded encoding; no runtime or wire interoperability claim. |
 
+| PLEC-022 | ACCEPTED | Corrective responsibilities | Bootstrap admission, bounded deduplication, independent recovery authority, publication/GC ownership and separate signing gates; wire qualification remains open. |
+
 Accepted decisions may change only through a successor ADR with migrations,
 security/compatibility impact, affected schemas/tasks/tests, and rollback.

@@ -1,0 +1,193 @@
+{
+  "schema_version": "plectarium.architecture-research.v1",
+  "recorded_at": "2026-09-26",
+  "status": "research_evidence_not_dependency_lock_or_approval",
+  "method": "Primary publisher documentation read with web tool. No package installation, provider access, publication or service start.",
+  "limitations": [
+    "URLs using current or latest may change; no immutable page snapshot is claimed.",
+    "Sources support documented interface properties, not Plectarium implementation or production qualification.",
+    "No provider pricing, legal fitness, customer requirements, naming availability or independent security certification was verified."
+  ],
+  "review_refinements": [
+    {
+      "recorded_at": "2026-09-26",
+      "questions": ["OQ-007"],
+      "kind": "design_comparison_not_new_experiment",
+      "change": "Compare a verified-root signed complete-release manifest with antirollback state against maintained TUF role/threshold/version/expiry metadata. Prefer TUF for the mature multi-component update and key-rotation target; retain the simpler option and transfer-contract qualification gate.",
+      "basis": "S14 supplies TUF properties; local accepted independent versioning, mode, BOM and recovery requirements motivate the conditional selection. No implementation, dependency or signing profile is qualified."
+    },
+    {
+      "recorded_at": "2026-09-26",
+      "questions": ["A10", "OQ-003", "OQ-006"],
+      "kind": "explicit_workload_assumptions_and_arithmetic",
+      "change": "Connect concurrency to mean service time, distinguish short-job admission stress from 60-second specialist work, define bounded queue/backpressure fixture settings, and separate 10,000/day storage illustration from continuous 10/s demand.",
+      "basis": "Proposed fixture assumptions and arithmetic only. Capacity ceiling C/E[S] and raw-storage arithmetic are estimates, not measured product performance or adopted production quotas."
+    },
+    {
+      "recorded_at": "2026-09-26",
+      "questions": ["A07", "OQ-005"],
+      "kind": "security_design_clarification",
+      "change": "Secret-bearing raw/native content fails ordinary admission/export before canonical persistence. Producer redaction precedes canonicalization; sanitized successors/derivatives have new identities; minimal incident records contain no secret values or snippets.",
+      "basis": "Existing product just-in-time credential, data-minimization and secret-confinement invariants; no detector effectiveness or incident-system implementation is claimed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "publisher": "SQLite",
+      "title": "Write-Ahead Logging",
+      "url": "https://www.sqlite.org/wal.html",
+      "retrieved_at": "2026-09-26",
+      "supports": "WAL uses host-local shared memory and permits one concurrent writer; not a network-filesystem deployment solution.",
+      "used_by": ["OQ-003"]
+    },
+    {
+      "id": "S02",
+      "publisher": "SQLite",
+      "title": "Write-Ahead Logging, section 11: WAL-Reset Bug",
+      "url": "https://www.sqlite.org/wal.html",
+      "retrieved_at": "2026-09-26",
+      "supports": "Official documentation reports fix in 3.51.3 and later and backports 3.44.6/3.50.7; multi-connection write/checkpoint races are affected. Ambient probe 3.51.0 is not qualified WAL runtime.",
+      "used_by": ["OQ-003", "A10", "X1"]
+    },
+    {
+      "id": "S03",
+      "publisher": "PostgreSQL Global Development Group",
+      "title": "PostgreSQL 18 SELECT documentation",
+      "url": "https://www.postgresql.org/docs/current/sql-select.html",
+      "retrieved_at": "2026-09-26",
+      "version_observed": "18",
+      "supports": "FOR UPDATE SKIP LOCKED can avoid contention in queue-like tables; skipped locked rows do not provide a general consistent view.",
+      "used_by": ["OQ-003"]
+    },
+    {
+      "id": "S04",
+      "publisher": "PostgreSQL Global Development Group",
+      "title": "Row Security Policies",
+      "url": "https://www.postgresql.org/docs/current/ddl-rowsecurity.html",
+      "retrieved_at": "2026-09-26",
+      "version_observed": "18",
+      "supports": "Superuser/BYPASSRLS and normally table-owner bypass, FORCE ROW LEVEL SECURITY option, and referential-integrity covert-channel cautions limit reliance on row security alone.",
+      "used_by": ["A07", "OQ-003"]
+    },
+    {
+      "id": "S05",
+      "publisher": "OpenID Foundation",
+      "title": "OpenID Connect Core 1.0 incorporating errata set 2",
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+      "retrieved_at": "2026-09-26",
+      "supports": "Issuer/subject identity, audience and nonce validation; authentication protocol does not define Plectarium tenant authorization.",
+      "used_by": ["OQ-002"]
+    },
+    {
+      "id": "S06",
+      "publisher": "IETF / RFC Editor",
+      "title": "RFC 9700: Best Current Practice for OAuth 2.0 Security",
+      "url": "https://www.rfc-editor.org/rfc/rfc9700.html",
+      "retrieved_at": "2026-09-26",
+      "published_at": "2025-01",
+      "supports": "Modern authorization-code security, PKCE, token privilege restriction and replay protections; no vendor certification or cost claim.",
+      "used_by": ["OQ-002"]
+    },
+    {
+      "id": "S07",
+      "publisher": "Open Policy Agent",
+      "title": "How to Deploy OPA",
+      "url": "https://www.openpolicyagent.org/docs/deploy",
+      "retrieved_at": "2026-09-26",
+      "supports": "OPA supports local deployment forms; policy-engine deployment does not supply business authority.",
+      "used_by": ["OQ-002"]
+    },
+    {
+      "id": "S08",
+      "publisher": "SPIFFE",
+      "title": "SPIFFE Overview",
+      "url": "https://spiffe.io/docs/latest/spiffe-about/overview/",
+      "retrieved_at": "2026-09-26",
+      "supports": "SPIFFE defines workload identities and verification material; useful as an optional workload identity adapter.",
+      "used_by": ["OQ-002"]
+    },
+    {
+      "id": "S09",
+      "publisher": "IETF / RFC Editor",
+      "title": "RFC 9334: Remote ATtestation procedureS Architecture",
+      "url": "https://www.rfc-editor.org/rfc/rfc9334.html",
+      "retrieved_at": "2026-09-26",
+      "supports": "Separates attester, verifier, evidence and relying-party appraisal, supporting explicit trust-tier design rather than equating TLS with attestation.",
+      "used_by": ["OQ-004"]
+    },
+    {
+      "id": "S10",
+      "publisher": "gVisor",
+      "title": "Security Model",
+      "url": "https://gvisor.dev/docs/architecture_guide/security/",
+      "retrieved_at": "2026-09-26",
+      "supports": "Sandbox defense-in-depth, syscall exposure, separately configured network/resource controls and residual host/hardware threats; not a Plectarium VM benchmark or assurance claim.",
+      "used_by": ["A07"]
+    },
+    {
+      "id": "S11",
+      "publisher": "Amazon Web Services",
+      "title": "How to prevent object overwrites with conditional writes",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/conditional-writes.html",
+      "retrieved_at": "2026-09-26",
+      "supports": "Amazon S3 conditional writes can prevent an overwrite under a condition; each alternate adapter still requires independent behavior qualification.",
+      "used_by": ["OQ-003"]
+    },
+    {
+      "id": "S12",
+      "publisher": "Sigstore",
+      "title": "Verifying Signatures",
+      "url": "https://docs.sigstore.dev/cosign/verifying/verify/",
+      "retrieved_at": "2026-09-26",
+      "supports": "Signature verification uses explicit identity/key trust inputs and documented bundles; exact offline bundle format/version remains to be pinned and tested.",
+      "used_by": ["OQ-004"]
+    },
+    {
+      "id": "S13",
+      "publisher": "Amazon Web Services",
+      "title": "Locking objects with Object Lock",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html",
+      "retrieved_at": "2026-09-26",
+      "supports": "Object storage provides retention/hold mechanisms; it cannot select the applicable customer/legal rule.",
+      "used_by": ["OQ-005"]
+    },
+    {
+      "id": "S14",
+      "publisher": "The Update Framework",
+      "title": "The Update Framework Specification",
+      "url": "https://theupdateframework.github.io/specification/latest/",
+      "retrieved_at": "2026-09-26",
+      "version_observed": "1.0.36",
+      "published_at": "2026-08-05",
+      "supports": "Role-based update metadata, threshold keys, versions/expiry, rollback/freeze defenses, and explicit initial-trust bootstrap non-goal. No dependency version was adopted.",
+      "used_by": ["OQ-007"]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "X1",
+      "kind": "stdlib_logical_transaction_and_effect_simulation",
+      "executed_at": "2026-09-26",
+      "working_directory": "/Users/jamesryancooper/Projects/plectarium",
+      "command": "python3 -B projects/plectarium/local/architecture-decision-pass/recovery_probe.py",
+      "script": "../../../../local/architecture-decision-pass/recovery_probe.py",
+      "script_sha256": "3c28ea257297de7038c403d349f1139121466c415aa80cb21460f0952c229320",
+      "result": "../../../../local/architecture-decision-pass/recovery_probe_result.json",
+      "result_sha256": "1cf415620c8d9ed610af51f48ed6b2481a16ef9a04ee70afe8033a7bc3071427",
+      "environment": {"python": "3.14.0", "sqlite": "3.51.0", "journal_mode": "delete", "os": "Darwin", "architecture": "arm64"},
+      "exit_code": 0,
+      "observations": {
+        "atomic_abort_job_outbox_rows": [0, 0],
+        "delivered_messages": 2,
+        "applied_control_events": 1,
+        "terminal_writes_stale_current_duplicate": [0, 1, 0],
+        "blind_retry_external_effects": 2,
+        "durable_success_reports": 0,
+        "downstream_unique_operation_effects": 1
+      },
+      "limitations": ["Not product code", "Not actual process or power-loss crash", "No network or real external tool", "No performance/security/tenant/durability qualification", "Ambient SQLite 3.51.0 must not qualify production WAL"],
+      "used_by": ["A08", "A10", "OQ-003"]
+    }
+  ]
+}

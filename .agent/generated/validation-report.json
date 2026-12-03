@@ -12,16 +12,16 @@
   ],
   "environment": {
     "platform": "darwin",
-    "python": "3.13.9"
+    "python": "3.14.0"
   },
   "freshness_rule": "Invalid when any non-excluded repository source byte or path changes.",
-  "generated_at": "2026-11-30T02:53:19.966835+00:00",
-  "generation_id": "020da9708f89d2922fb408f05f77b292",
+  "generated_at": "2026-12-03T14:18:30.501721+00:00",
+  "generation_id": "16b50941cf7f238763f365e3f58a6503",
   "git_scope": {
     "available": true,
     "ignored": 0,
-    "tracked_modified": 4,
-    "untracked": 1
+    "tracked_modified": 28,
+    "untracked": 2
   },
   "limitations": [
     "Structural pass does not prove implementation or project readiness.",
@@ -30,7 +30,7 @@
   ],
   "result": "PASS",
   "schema_version": "harness.validation-report.v1",
-  "source_fingerprint": "f07c63e81e61ea6fc49394eeef50a62afb9c46d5c4e8c84be3b16f629b3d8017",
+  "source_fingerprint": "a5f562cdc163f4ade7d56d9209e4e9d477a5ae00ed64d6724d716ce49c23864a",
   "task_and_decision_links": [],
   "validator_version": "1.0.0"
 }

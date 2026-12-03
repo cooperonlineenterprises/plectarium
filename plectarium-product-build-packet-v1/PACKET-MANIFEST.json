@@ -24,9 +24,9 @@
     "packet_manifest_sha256": "54116db0e4f518ffe793df3d3ebd2b87064f00aab10b373bf1909f9126b24867"
   },
   "counts": {
-    "content_files": 121,
+    "content_files": 122,
     "json_schemas": 17,
-    "decisions": 21,
+    "decisions": 22,
     "tasks": 20,
     "release_gates": 16,
     "ready_implementation_tasks": 1
@@ -40,20 +40,20 @@
   "files": [
     {
       "path": "ARCHITECTURE.md",
-      "sha256": "f3c4032c393ad962d0d0ca32bc24293a771b0881f4a50513cbe0bd602282046e",
-      "bytes": 3541,
+      "sha256": "18e335b35c72c508f44cadfe673b3334100a7f3f70c1777525c1009bfea323d8",
+      "bytes": 3967,
       "classification": "project-context"
     },
     {
       "path": "CHARTER.md",
-      "sha256": "35dc4fe7f6d5fd5301cf3ce2237e4afccc027f2d72e0a5724e269863a688dbe1",
-      "bytes": 2500,
+      "sha256": "7bccf1109e5bceccdb880b44135e8e578fcb0132349d73adf0f376a023a83da2",
+      "bytes": 2488,
       "classification": "normative"
     },
     {
       "path": "DECISIONS.md",
-      "sha256": "b475aabbd129c1c76406a3795a18a9e0eb6cf8d84542b3c2df052c88fddd5a84",
-      "bytes": 753,
+      "sha256": "7bcf10be5b94eaf6de770e277c0c36f718dbba6a9fd57189cafcdd69024ce59f",
+      "bytes": 847,
       "classification": "governance"
     },
     {
@@ -64,14 +64,14 @@
     },
     {
       "path": "OPEN-QUESTIONS.md",
-      "sha256": "81f267c72a6413a40a3a83265b032eb59cd071a317a4b88137d9151e4de5169e",
-      "bytes": 2261,
+      "sha256": "e141c6ceff7c3fd410282dcbad077871c579b2a312ba6d65b8bc68a3c6c8155d",
+      "bytes": 8047,
       "classification": "governance"
     },
     {
       "path": "README.md",
-      "sha256": "77d2bf92eed9d0f3a0a35bda2f8785fa8ce9e0c9b1052030077a3118468629a0",
-      "bytes": 2225,
+      "sha256": "28616350b1f6762f4b2ad4a50f291a68787f2be0902037ec527787fc8f402cb5",
+      "bytes": 2228,
       "classification": "project-context"
     },
     {
@@ -148,8 +148,8 @@
     },
     {
       "path": "agent/tasks/PLEC-CAT-001.md",
-      "sha256": "a77c4e70936e36bae3a1d7ef1d81e0f3299dee5ae237246bb24cf1ee172deb40",
-      "bytes": 606,
+      "sha256": "b42d18ab89514aaded5313e04c213a62ede36eefb8a13aa2820c1f7466f1b2c2",
+      "bytes": 742,
       "classification": "governance"
     },
     {
@@ -244,8 +244,8 @@
     },
     {
       "path": "agent/tasks/PLEC-UX-001.md",
-      "sha256": "25dd03366fcc5304e727c58b6326e1925562a363b8d8eb21ed1f818ed98b274b",
-      "bytes": 522,
+      "sha256": "44b5aacf9c098aaa113b9151ecd60558810e95d6c0cfbf8ab4c0eb21df863f96",
+      "bytes": 756,
       "classification": "governance"
     },
     {
@@ -315,6 +315,12 @@
       "classification": "governance"
     },
     {
+      "path": "design/adr/ADR-008.md",
+      "sha256": "70e349c38db8117552f5c89277ca62dbad578a30077d479957f73358d059d4e8",
+      "bytes": 5985,
+      "classification": "governance"
+    },
+    {
       "path": "design/data-ownership.md",
       "sha256": "8c4c63d04c4a8eec3f583b469cf3a149b0b68dac53402783d7a01c2936f9b2f3",
       "bytes": 1048,
@@ -322,14 +328,14 @@
     },
     {
       "path": "design/decision-ledger.md",
-      "sha256": "af49b8950e66e310e03c17b91aa2eadf011e0553c32ccecd378075f158fa0a5a",
-      "bytes": 2412,
+      "sha256": "7aea9dfa21430bdc4d1e495549725cd123796d6d1a9ce0dc562d7888114e0beb",
+      "bytes": 2631,
       "classification": "governance"
     },
     {
       "path": "design/decisions.yaml",
-      "sha256": "de63bf666c3ce3537e7371a0d2fcba8e0b8ec51442bb215d052b13328f4ba482",
-      "bytes": 5001,
+      "sha256": "9972d4f862d38ccbd09c20f91b0baaafc453140e6ea2f97ff160e1350f29aa6d",
+      "bytes": 5417,
       "classification": "machine-readable-normative"
     },
     {
@@ -376,14 +382,14 @@
     },
     {
       "path": "evals/release-gates.yaml",
-      "sha256": "2343f92e422cd33a526999de057a277163fc3a12ef5ea3fbd04cb6c8c7fb3922",
-      "bytes": 1906,
+      "sha256": "bbfebf794bcc0ff0a81d2d9de89be83192635a41f6657d89ca85f2be6705ea41",
+      "bytes": 1919,
       "classification": "machine-readable-normative"
     },
     {
       "path": "evals/test-catalog.yaml",
-      "sha256": "e1690a1c48f76c2b9a4b984a1a3e55e724a97ede2b4603a61a2b36f2f74d1db1",
-      "bytes": 4388,
+      "sha256": "091b0cc95bc631f1da38bbfa5d0f4c3c681fa996081967dda67a8871efd58883",
+      "bytes": 4614,
       "classification": "machine-readable-normative"
     },
     {
@@ -568,14 +574,14 @@
     },
     {
       "path": "spec/artifact-result-provenance.md",
-      "sha256": "94f4e4913268ce7e3b31f29d59bfe84e857b5bc81f472c0aea60f4e952edf280",
-      "bytes": 1719,
+      "sha256": "93d18c90b7c4b7f76935abf2e3f0951237ca3ce48ae2d3390a0148447db2a927",
+      "bytes": 2787,
       "classification": "normative"
     },
     {
       "path": "spec/catalog-and-discovery.md",
-      "sha256": "6ed6b77bdd92c23c434f133c65fca1c029bddea0f4042b5e3c86dc9367edcd24",
-      "bytes": 2175,
+      "sha256": "be8f8c16555d066e495eeb87d64762ce3e7410e17f9eef9382713d8265e607be",
+      "bytes": 3102,
       "classification": "normative"
     },
     {
@@ -586,8 +592,8 @@
     },
     {
       "path": "spec/failure-recovery-and-idempotency.md",
-      "sha256": "8a4378f6724aed923602bb2469b3198999a14dc0c186d56d171b8585d8646575",
-      "bytes": 1434,
+      "sha256": "5492b5f96a2e5aa714cbda2f545b3a59a89968075c663ac84d7a1143233ec9d4",
+      "bytes": 2850,
       "classification": "normative"
     },
     {
@@ -604,8 +610,8 @@
     },
     {
       "path": "spec/invariants.md",
-      "sha256": "f4416e35925044af78cf909c565867edaafaf1275770c7adacbf613b46988627",
-      "bytes": 2716,
+      "sha256": "9193782557b5d5a4b54f5df393ca4e56dad88e26ddd889f4d6246d1dd74bd2cf",
+      "bytes": 2912,
       "classification": "normative"
     },
     {
@@ -628,20 +634,20 @@
     },
     {
       "path": "spec/product-experience.md",
-      "sha256": "56efcfb229ac581a41af7525196da943d2fbc9676d3eef4fbd98e232accd587a",
-      "bytes": 1802,
+      "sha256": "c0fb0cc84ea5fa460bba2e4efbb6fa4de3798c53c264929fc187477547a57017",
+      "bytes": 2470,
       "classification": "normative"
     },
     {
       "path": "spec/request-plan-and-approval.md",
-      "sha256": "32ce9dda28156baf7bde1e14e5b4771844da10b3b24ad3bc956a74dff0eab9ef",
-      "bytes": 1573,
+      "sha256": "e948d79b050151ba7a3824e512c15b14a671f9da2dfb81965d35d430448e38e1",
+      "bytes": 2612,
       "classification": "normative"
     },
     {
       "path": "spec/runner-coordination.md",
-      "sha256": "e1cb54c2de257b1df79b7d252f2935b23b54c61bec97c54decc31138f84f6211",
-      "bytes": 2055,
+      "sha256": "523361bd1efa2aeba9122b84cff2a0994f82e703cb295fb3851e6c64f1481635",
+      "bytes": 2985,
       "classification": "normative"
     },
     {
@@ -754,8 +760,8 @@
     },
     {
       "path": "spec/terminology.md",
-      "sha256": "867553dd018d0f3c0232f88b173777f19ddf904bbf74515652befce3199e0ce5",
-      "bytes": 1812,
+      "sha256": "81c071da90bd0715f1511e72ad337ac77e207288855d103838cb4fe41ff30bf8",
+      "bytes": 2230,
       "classification": "normative"
     },
     {

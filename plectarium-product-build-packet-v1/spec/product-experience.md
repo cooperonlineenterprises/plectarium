@@ -37,3 +37,7 @@ fresh evaluation; the packet makes no current conformance claim.
 Web, suite CLI, and API project the same application services and schemas.
 Convenience interfaces cannot add hidden installation, broader permissions, or
 different completion semantics.
+
+## Onboarding, help and conversational choices
+
+Introduce Plectarium as “a suite of specialist tools.” Use the name-and-job labels in the [discovery specification](catalog-and-discovery.md) in web, CLI and conversation, including when more than one specialist matches. Ask “Explore possible approaches with Eupora, or weigh options against your priorities with Gnomia?” A result reports the evidence and scope. For example, “Sibyl found that rollback evidence is missing for this candidate.” Show approval separately, naming the person or policy in the actual approval record. In a fixture with no approval record, display “Release approval pending.”

@@ -13,6 +13,23 @@ Plectarium validates the exact pinned family result-reference and envelope
 schemas, coordinate consistency, subject/scope, completion, payload references,
 checksums, provenance, and declared limitations. Domain payloads remain opaque.
 
+## Publication and collection boundary
+
+Artifact/Jobs/Operations owners must serialize publication reservations and
+reference rights with deletion claims in their authoritative metadata. Bind
+verification/finalization to exact immutable object generations and a valid
+attempt/fence. A collector that wins an eligible deletion claim prevents later
+publication; a reserved/referenced generation cannot be collected as an orphan.
+Provider lifecycle expiration and independent cleanup cannot bypass that protocol.
+Deletion retries must not target a replacement generation at a reused locator.
+
+Authorized purge first records unavailable/access-denied lifecycle state for
+affected managed references/projections, then performs resumable deletion under
+the approved retention/backup policy. Exact provider durability and unexpected-loss
+assumptions remain explicit; SQL CAS and hashes alone do not guarantee object
+availability. ADR-008 records the correction and required interleaving tests;
+new metadata/wire fields and actual storage adapters remain qualification work.
+
 ## Verification states
 
 Checksum status: `verified`, `mismatch`, `missing`, `not_checked`.  

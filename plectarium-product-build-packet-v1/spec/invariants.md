@@ -9,6 +9,7 @@ silently weaken these rules.
 4. **Pinned external authority.** Family contracts are consumed by immutable source lock, never copied as a mutable Plectarium fork.
 5. **Opaque domain payloads.** The suite validates and preserves declared contracts without reinterpreting domain meaning.
 6. **Plan-bound execution.** Approval binds the exact immutable capability-authored plan digest, subject, scope, profile, and permission subset.
+   Dynamic discovery and planning code require the separate restricted bootstrap admission defined in ADR-008; that admission cannot authorize the specialist work requested by its resulting plan.
 7. **No transport privilege.** Web, CLI, API, CI, queue, OCI, MCP, runner, or air-gap transport cannot expand authority.
 8. **No evidence authority.** Results may inform decisions but never authorize mutation, publication, deployment, communication, or controlled-resource writes.
 9. **Tenant isolation.** Metadata, artifacts, caches, queues, runners, credentials, indexes, and audit are tenant-authorized without cross-tenant existence disclosure.
