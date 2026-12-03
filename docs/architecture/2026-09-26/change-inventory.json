@@ -1,0 +1,223 @@
+{
+  "scope": "Local uncommitted design pass; baseline repositories were clean. No Git commit or external publication.",
+  "repositories": {
+    "plectarium-family": {
+      "head": "f6e9541356100084b51cb16ada36b8f530cc07d6",
+      "files": [
+        {
+          "status": " M",
+          "path": ".agent/context.json"
+        },
+        {
+          "status": "??",
+          "path": ".agent/decisions/DEC-0007-contract-evolution-and-evidence-gates.md"
+        },
+        {
+          "status": "??",
+          "path": ".agent/decisions/DEC-0008-independent-interfaces-and-language-policy.md"
+        },
+        {
+          "status": "??",
+          "path": ".agent/decisions/DEC-0009-trust-production-and-licensing-gates.md"
+        },
+        {
+          "status": "??",
+          "path": ".agent/evidence/EVD-0024-architecture-decision-pass.md"
+        },
+        {
+          "status": " M",
+          "path": ".agent/generated/manifest.json"
+        },
+        {
+          "status": " M",
+          "path": ".agent/generated/validation-report.json"
+        },
+        {
+          "status": "??",
+          "path": ".agent/reviews/REV-0011-architecture-decision-pass.md"
+        },
+        {
+          "status": " M",
+          "path": ".agent/state/current.json"
+        },
+        {
+          "status": "??",
+          "path": ".agent/tasks/TASK-0015-architecture-decision-pass.md"
+        },
+        {
+          "status": " M",
+          "path": "README.md"
+        },
+        {
+          "status": "??",
+          "path": "docs/architecture/2026-09-26/README.md"
+        },
+        {
+          "status": "??",
+          "path": "docs/architecture/2026-09-26/backlog.md"
+        },
+        {
+          "status": "??",
+          "path": "docs/architecture/2026-09-26/family-options.md"
+        },
+        {
+          "status": "??",
+          "path": "docs/architecture/2026-09-26/family-sources.json"
+        },
+        {
+          "status": " M",
+          "path": "project-dossier/CHECKSUMS.sha256"
+        },
+        {
+          "status": " M",
+          "path": "project-dossier/MANIFEST.json"
+        },
+        {
+          "status": " M",
+          "path": "standalone-capability-family-packet-v1/ARCHITECTURE.md"
+        },
+        {
+          "status": " M",
+          "path": "standalone-capability-family-packet-v1/OPEN-QUESTIONS.md"
+        },
+        {
+          "status": " M",
+          "path": "standalone-capability-family-packet-v1/PACKET-CHECKSUMS.sha256"
+        },
+        {
+          "status": " M",
+          "path": "standalone-capability-family-packet-v1/PACKET-MANIFEST.json"
+        }
+      ]
+    },
+    "plectarium": {
+      "head": "47181c370ebfd4fcd47177f169d192910c49fd32",
+      "files": [
+        {
+          "status": "??",
+          "path": ".agent/decisions/DEC-0005-source-change-workflow-and-semantic-parity.md"
+        },
+        {
+          "status": "??",
+          "path": ".agent/decisions/DEC-0006-mode-boundaries-and-uncertain-effects.md"
+        },
+        {
+          "status": "??",
+          "path": ".agent/decisions/DEC-0007-technology-profiles-and-operating-targets.md"
+        },
+        {
+          "status": "??",
+          "path": ".agent/evidence/EVD-0013-architecture-decision-pass.md"
+        },
+        {
+          "status": " M",
+          "path": ".agent/generated/manifest.json"
+        },
+        {
+          "status": " M",
+          "path": ".agent/generated/validation-report.json"
+        },
+        {
+          "status": "??",
+          "path": ".agent/reviews/REV-0013-architecture-decision-pass.md"
+        },
+        {
+          "status": " M",
+          "path": ".agent/state/current.json"
+        },
+        {
+          "status": "??",
+          "path": ".agent/tasks/TASK-0006-architecture-decision-pass.md"
+        },
+        {
+          "status": " M",
+          "path": ".agent/validators.json"
+        },
+        {
+          "status": " M",
+          "path": "README.md"
+        },
+        {
+          "status": "??",
+          "path": "docs/architecture/2026-09-26/README.md"
+        },
+        {
+          "status": "??",
+          "path": "docs/architecture/2026-09-26/additional-questions.md"
+        },
+        {
+          "status": "??",
+          "path": "docs/architecture/2026-09-26/backlog.md"
+        },
+        {
+          "status": "??",
+          "path": "docs/architecture/2026-09-26/baseline.md"
+        },
+        {
+          "status": "??",
+          "path": "docs/architecture/2026-09-26/change-inventory.json"
+        },
+        {
+          "status": "??",
+          "path": "docs/architecture/2026-09-26/closeout.md"
+        },
+        {
+          "status": "??",
+          "path": "docs/architecture/2026-09-26/question-register.json"
+        },
+        {
+          "status": "??",
+          "path": "docs/architecture/2026-09-26/question-register.md"
+        },
+        {
+          "status": "??",
+          "path": "docs/architecture/2026-09-26/target-architecture.md"
+        },
+        {
+          "status": "??",
+          "path": "docs/architecture/2026-09-26/technology-options.md"
+        },
+        {
+          "status": "??",
+          "path": "docs/architecture/2026-09-26/technology-sources.json"
+        },
+        {
+          "status": "??",
+          "path": "docs/architecture/2026-09-26/workflow-options.md"
+        },
+        {
+          "status": "??",
+          "path": "docs/architecture/2026-09-26/workflow-sources.json"
+        },
+        {
+          "status": " M",
+          "path": "plectarium-product-build-packet-v1/ARCHITECTURE.md"
+        },
+        {
+          "status": " M",
+          "path": "plectarium-product-build-packet-v1/OPEN-QUESTIONS.md"
+        },
+        {
+          "status": " M",
+          "path": "plectarium-product-build-packet-v1/PACKET-CHECKSUMS.sha256"
+        },
+        {
+          "status": " M",
+          "path": "plectarium-product-build-packet-v1/PACKET-MANIFEST.json"
+        },
+        {
+          "status": " M",
+          "path": "project-dossier/CHECKSUMS.sha256"
+        },
+        {
+          "status": " M",
+          "path": "project-dossier/MANIFEST.json"
+        },
+        {
+          "status": "??",
+          "path": "scripts/validate_design_pass.py"
+        }
+      ]
+    }
+  }
+}

@@ -9,6 +9,12 @@ not grant a lease or permission.
 
 ## Pull and lease protocol
 
+The domain-execution leases below follow canonical plan approval. The separate
+fixed bootstrap admission in ADR-008 allows only bounded planning/dynamic
+discovery/doctor invocation before that plan exists. It is independently
+caller/policy-authorized and enforced, not a substitute for plan approval.
+Actual bootstrap representations require versioned contract acceptance first.
+
 Private runners should use authenticated outbound polling or streaming where
 practical. A lease binds tenant, job, attempt, plan digest, coordinate,
 execution profile, permission decision, credential references, fencing token,
@@ -17,6 +23,14 @@ TTL, heartbeat interval, output limits, and upload targets.
 Runners must reject mismatches, expired/revoked leases, unsupported profiles,
 unknown coordinates, or broader permissions. Heartbeats carry status and
 bounded metrics, not secrets or arbitrary log content.
+
+Each offered profile must define start-admission ordering, its actual revocation
+observation/acknowledgment bounds, credential/lease deadlines and partition refusal.
+Delayed starts after effective expiry refuse. Disconnected profiles cannot claim
+knowledge of later remote revocation; admitted snapshots/windows and trusted
+clock/recovery prerequisites must be explicit. Missing required facts deny the
+dependent execution. Surviving processes/effects need containment/reconciliation,
+not a claim that lease expiry or cancellation undid prior work.
 
 ## Required profiles
 

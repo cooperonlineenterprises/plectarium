@@ -49,3 +49,12 @@ release readiness.
 The setup-only validation sequence uses the generated harness plus the
 already-configured Python 3.14 packet runtime recorded in
 `.agent/validators.json`; no dependency installation is implied or authorized.
+
+## Architecture decision pass
+
+See [suite decisions, coverage and follow-up](docs/architecture/2026-09-26/README.md)
+for the 2026-09-26 local design pass. Adoption, implementation and qualification
+are recorded separately; existing schema versions and consumer pins are preserved.
+
+Independent verification and finding-based corrections are recorded in
+[the verification handoff](docs/architecture/2026-09-26/verification/README.md).

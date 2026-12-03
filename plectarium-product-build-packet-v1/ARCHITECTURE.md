@@ -82,3 +82,12 @@ Later code-bearing work may create `apps/web`, `apps/control-plane`,
 `apps/suite-cli`, product components, interfaces, execution profiles,
 compatibility, distributions, deployment, and tests. These paths are not
 materialized by the foundation task.
+
+## 2026-09-26 design elaboration
+
+The architecture decision pass at `repo:docs/architecture/2026-09-26/README.md`
+compares current options and records
+bounded local decisions, evidence limits and follow-up work. Its dispositions
+do not promote provisional contracts, change existing schema bytes or consumer
+pins, or establish implementation/release readiness. Existing invariants and
+release commitments remain controlling.

@@ -14,3 +14,4 @@ architecture. Deferred and open items remain non-claims.
 | PLEC-011–016 | artifacts, compatibility, modes, credentials, tenancy |
 | PLEC-017–020 | direct use, AI limits, extraction, readiness truth |
 | PLEC-021 | internal schema registry and canonical encoding |
+| PLEC-022 | independently reviewed admission, recovery, storage and trust-gate corrections |

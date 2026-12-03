@@ -1,0 +1,89 @@
+{
+  "scope": "Exact pre-correction bytes; prior source links resolve in the original repository context, not this archive.",
+  "snapshots": [
+    {
+      "original_repository": "plectarium",
+      "original_path": ".agent/decisions/DEC-0006-mode-boundaries-and-uncertain-effects.md",
+      "snapshot": "history/suite/.agent/decisions/DEC-0006-mode-boundaries-and-uncertain-effects.md",
+      "sha256": "2da4a4f37bb6d48f2eb190e744bf379967dcbe583dbd9fab40423b9d9a8d1742",
+      "role": "immutable_review_input_not_current_instruction"
+    },
+    {
+      "original_repository": "plectarium",
+      "original_path": "docs/architecture/2026-09-26/target-architecture.md",
+      "snapshot": "history/suite/docs/architecture/2026-09-26/target-architecture.md",
+      "sha256": "f15a863a54027cb47148a74f1c8a1397d8a2f9a2e3bb14777b750e093c322d51",
+      "role": "immutable_review_input_not_current_instruction"
+    },
+    {
+      "original_repository": "plectarium",
+      "original_path": "docs/architecture/2026-09-26/workflow-options.md",
+      "snapshot": "history/suite/docs/architecture/2026-09-26/workflow-options.md",
+      "sha256": "45553a77228997262e9a9705914357428af5af9d44c4fb042f72c973a371666d",
+      "role": "immutable_review_input_not_current_instruction"
+    },
+    {
+      "original_repository": "plectarium",
+      "original_path": "docs/architecture/2026-09-26/technology-options.md",
+      "snapshot": "history/suite/docs/architecture/2026-09-26/technology-options.md",
+      "sha256": "34d5a11fe47728852f464abed2d348e6a771d6f7c904ef6db39479983824bed4",
+      "role": "immutable_review_input_not_current_instruction"
+    },
+    {
+      "original_repository": "plectarium",
+      "original_path": "docs/architecture/2026-09-26/backlog.md",
+      "snapshot": "history/suite/docs/architecture/2026-09-26/backlog.md",
+      "sha256": "bfb022ad4f050025e9deb732f4bb6b224de570de064e3734cc1cea879bc457bd",
+      "role": "immutable_review_input_not_current_instruction"
+    },
+    {
+      "original_repository": "plectarium",
+      "original_path": "docs/architecture/2026-09-26/question-register.json",
+      "snapshot": "history/suite/docs/architecture/2026-09-26/question-register.json",
+      "sha256": "c2d4e902e34177fbb7e35b4302c94431101ac7b67a228eea9ed4274901ef39de",
+      "role": "immutable_review_input_not_current_instruction"
+    },
+    {
+      "original_repository": "plectarium",
+      "original_path": "docs/architecture/2026-09-26/question-register.md",
+      "snapshot": "history/suite/docs/architecture/2026-09-26/question-register.md",
+      "sha256": "d4e1c93fa117766a7d87343a4419113e0ede784902dc1d275f470fbf517727eb",
+      "role": "immutable_review_input_not_current_instruction"
+    },
+    {
+      "original_repository": "plectarium",
+      "original_path": "plectarium-product-build-packet-v1/spec/invariants.md",
+      "snapshot": "history/suite/plectarium-product-build-packet-v1/spec/invariants.md",
+      "sha256": "f4416e35925044af78cf909c565867edaafaf1275770c7adacbf613b46988627",
+      "role": "immutable_review_input_not_current_instruction"
+    },
+    {
+      "original_repository": "plectarium",
+      "original_path": "plectarium-product-build-packet-v1/spec/request-plan-and-approval.md",
+      "snapshot": "history/suite/plectarium-product-build-packet-v1/spec/request-plan-and-approval.md",
+      "sha256": "32ce9dda28156baf7bde1e14e5b4771844da10b3b24ad3bc956a74dff0eab9ef",
+      "role": "immutable_review_input_not_current_instruction"
+    },
+    {
+      "original_repository": "plectarium",
+      "original_path": "plectarium-product-build-packet-v1/spec/runner-coordination.md",
+      "snapshot": "history/suite/plectarium-product-build-packet-v1/spec/runner-coordination.md",
+      "sha256": "e1cb54c2de257b1df79b7d252f2935b23b54c61bec97c54decc31138f84f6211",
+      "role": "immutable_review_input_not_current_instruction"
+    },
+    {
+      "original_repository": "plectarium",
+      "original_path": "plectarium-product-build-packet-v1/spec/failure-recovery-and-idempotency.md",
+      "snapshot": "history/suite/plectarium-product-build-packet-v1/spec/failure-recovery-and-idempotency.md",
+      "sha256": "8a4378f6724aed923602bb2469b3198999a14dc0c186d56d171b8585d8646575",
+      "role": "immutable_review_input_not_current_instruction"
+    },
+    {
+      "original_repository": "plectarium",
+      "original_path": "plectarium-product-build-packet-v1/spec/artifact-result-provenance.md",
+      "snapshot": "history/suite/plectarium-product-build-packet-v1/spec/artifact-result-provenance.md",
+      "sha256": "94f4e4913268ce7e3b31f29d59bfe84e857b5bc81f472c0aea60f4e952edf280",
+      "role": "immutable_review_input_not_current_instruction"
+    }
+  ]
+}

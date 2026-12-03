@@ -1,0 +1,848 @@
+{
+  "purpose": "Single navigational register for 30 questions; substantive decisions stay in owning repositories.",
+  "date": "2026-09-26",
+  "adoption_state": "locally_adopted_design",
+  "disposition_scope": "Each disposition applies to the explicit answer; accepted interim rules do not discharge final stabilization/qualification/external gates.",
+  "questions": [
+    {
+      "id": "FQ-001",
+      "disposition": "Deferred for evidence",
+      "answer": "Use the production Verity/Titra/Ortha evidence gate; retain v0 and no SDK extraction now.",
+      "owner": "Family Architecture Lead and first-three maintainers",
+      "source": {
+        "repository": "plectarium-family",
+        "path": "standalone-capability-family-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "FQ-001"
+      },
+      "decision": {
+        "repository": "plectarium-family",
+        "path": ".agent/decisions/DEC-0007-contract-evolution-and-evidence-gates.md"
+      },
+      "analysis": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/family-options.md",
+        "anchor": "FQ-001"
+      },
+      "backlog": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "FB-08"
+      },
+      "next_action": "Collect production integration receipts and field/extension/migration evidence for a successor manifest ADR.",
+      "resolution_criterion": "All three named production integrations, v3 divergence dispositions, conformance and rollback evidence plus required architecture/security/maintainer review.",
+      "reconsideration": "Real domain mismatch or evidence for a narrower independently stabilizable contract."
+    },
+    {
+      "id": "FQ-002",
+      "disposition": "Deferred for evidence",
+      "answer": "Prefer a narrow routing/integrity envelope with producer-owned payloads and explicit consumer profiles; final field set awaits implemented use.",
+      "owner": "Evidence Systems Lead and consuming maintainers",
+      "source": {
+        "repository": "plectarium-family",
+        "path": "standalone-capability-family-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "FQ-002"
+      },
+      "decision": {
+        "repository": "plectarium-family",
+        "path": ".agent/decisions/DEC-0007-contract-evolution-and-evidence-gates.md"
+      },
+      "analysis": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/family-options.md",
+        "anchor": "FQ-002"
+      },
+      "backlog": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "FB-03"
+      },
+      "next_action": "Implement two non-UCA bundles and an aggregator with exact native-to-import transformations.",
+      "resolution_criterion": "Field-by-field producer/consumer evidence, preserved originals/completion, incompatible/partial/missing cases and reviewed schema successor.",
+      "reconsideration": "A field cannot be populated truthfully or a repeatedly necessary common concept is absent."
+    },
+    {
+      "id": "FQ-003",
+      "disposition": "Provisional",
+      "answer": "Use static manifests first, explicit CLI confirmation, and digest-bound OCI/registry/host projections.",
+      "owner": "Interface Lead, suite catalog and producer maintainers",
+      "source": {
+        "repository": "plectarium-family",
+        "path": "standalone-capability-family-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "FQ-003"
+      },
+      "decision": {
+        "repository": "plectarium-family",
+        "path": ".agent/decisions/DEC-0008-independent-interfaces-and-language-policy.md"
+      },
+      "analysis": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/family-options.md",
+        "anchor": "FQ-003"
+      },
+      "backlog": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "FB-04"
+      },
+      "next_action": "Run two-capability local/OCI/Octon discovery and malicious-input/profile tests.",
+      "resolution_criterion": "No inspection-time execution/install/network; all representations bind exact artifacts; actual named transport matrix passes.",
+      "reconsideration": "Runtime facts cannot be represented safely or an actual transport requires new semantics."
+    },
+    {
+      "id": "FQ-004",
+      "disposition": "Proposed",
+      "answer": "Prefer descriptive technical identity and explicit character mapping with publisher-scoped distribution; actual public names await owner review.",
+      "owner": "Each Capability Product/Interface Owner",
+      "source": {
+        "repository": "plectarium-family",
+        "path": "standalone-capability-family-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "FQ-004"
+      },
+      "decision": {
+        "repository": "plectarium-family",
+        "path": ".agent/decisions/DEC-0008-independent-interfaces-and-language-policy.md"
+      },
+      "analysis": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/family-options.md",
+        "anchor": "FQ-004"
+      },
+      "backlog": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "FB-07"
+      },
+      "next_action": "Select concrete per-ecosystem coordinates with current collision, ownership, routing and migration evidence.",
+      "resolution_criterion": "Owner-reviewed names pass normalized registry/PATH and clean-host routing/upgrade checks; no inferred reservation.",
+      "reconsideration": "Actual collision or costly/confusing migration."
+    },
+    {
+      "id": "FQ-005",
+      "disposition": "Proposed",
+      "answer": "Prefer consumer trust tiers: useful local signature absence and authenticated organizational evidence, using standard portable signing.",
+      "owner": "Security and Provenance Leads",
+      "source": {
+        "repository": "plectarium-family",
+        "path": "standalone-capability-family-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "FQ-005"
+      },
+      "decision": {
+        "repository": "plectarium-family",
+        "path": ".agent/decisions/DEC-0009-trust-production-and-licensing-gates.md"
+      },
+      "analysis": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/family-options.md",
+        "anchor": "FQ-005"
+      },
+      "backlog": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "FB-05"
+      },
+      "next_action": "Complete threat/key lifecycle design and real CI/Octon/offline verification flows before a family policy ADR.",
+      "resolution_criterion": "Wrong role/tenant/root, absence, tamper, expiry/revocation and recovery tested; required leads accept exact policy.",
+      "reconsideration": "Offline confidentiality or key-management costs make the preferred signing infrastructure unsuitable."
+    },
+    {
+      "id": "FQ-006",
+      "disposition": "Deferred for evidence",
+      "answer": "Keep production denied; target exact domain observation profiles after least-privilege pilots, preferring supplied snapshots first.",
+      "owner": "Security, domain and environment owners",
+      "source": {
+        "repository": "plectarium-family",
+        "path": "standalone-capability-family-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "FQ-006"
+      },
+      "decision": {
+        "repository": "plectarium-family",
+        "path": ".agent/decisions/DEC-0009-trust-production-and-licensing-gates.md"
+      },
+      "analysis": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/family-options.md",
+        "anchor": "FQ-006"
+      },
+      "backlog": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "FB-05"
+      },
+      "next_action": "Threat-model one profile, test enforceability in a replica, then seek separate exact pilot authority.",
+      "resolution_criterion": "Domain/security acceptance of observed bounded effects, limits, data handling, cancellation and stop controls for that exact profile.",
+      "reconsideration": "Provider behavior defeats enforcement or evidence can be obtained more safely offline."
+    },
+    {
+      "id": "FQ-007",
+      "disposition": "Provisional",
+      "answer": "Use producer material-change dependencies and consumer applicability policy; keep freshness, compatibility and availability separate.",
+      "owner": "Evidence Systems Lead, producer and consumer owners",
+      "source": {
+        "repository": "plectarium-family",
+        "path": "standalone-capability-family-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "FQ-007"
+      },
+      "decision": {
+        "repository": "plectarium-family",
+        "path": ".agent/decisions/DEC-0007-contract-evolution-and-evidence-gates.md"
+      },
+      "analysis": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/family-options.md",
+        "anchor": "FQ-007"
+      },
+      "backlog": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "FB-06"
+      },
+      "next_action": "Build labeled change matrices and actual aggregation/reuse experiments.",
+      "resolution_criterion": "Changed revision/config/environment/tool/advisory/scope cases give justified reuse/invalidation and preserve native completion.",
+      "reconsideration": "Observed false reuse or unnecessary recomputation changes the tradeoff."
+    },
+    {
+      "id": "FQ-008",
+      "disposition": "Accepted",
+      "answer": "Retain five top-level completion meanings with versioned domain details; stabilize no new common extension yet.",
+      "owner": "Family Architecture Lead and producer maintainers",
+      "source": {
+        "repository": "plectarium-family",
+        "path": "standalone-capability-family-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "FQ-008"
+      },
+      "decision": {
+        "repository": "plectarium-family",
+        "path": ".agent/decisions/DEC-0007-contract-evolution-and-evidence-gates.md"
+      },
+      "analysis": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/family-options.md",
+        "anchor": "FQ-008"
+      },
+      "backlog": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "FB-06"
+      },
+      "next_action": "Compare three implemented completion models and round-trip unknown domain details.",
+      "resolution_criterion": "Plan-node, denied/missing/stale/timeout/cancel cases remain truthful; any proposed extension has repeated evidence and a family ADR.",
+      "reconsideration": "Three implemented domains demonstrate a necessary meaning the current model cannot express."
+    },
+    {
+      "id": "FQ-009",
+      "disposition": "Accepted",
+      "answer": "Use capability-owned language choices under common external and operational tests; no family-wide language default.",
+      "owner": "Each Capability Architecture Lead",
+      "source": {
+        "repository": "plectarium-family",
+        "path": "standalone-capability-family-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "FQ-009"
+      },
+      "decision": {
+        "repository": "plectarium-family",
+        "path": ".agent/decisions/DEC-0008-independent-interfaces-and-language-policy.md"
+      },
+      "analysis": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/family-options.md",
+        "anchor": "FQ-009"
+      },
+      "backlog": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "FB-02"
+      },
+      "next_action": "Record workload/tooling/packaging/platform/maintenance comparison in the owning project and spike only unresolved alternatives.",
+      "resolution_criterion": "One authoritative engine; clean-host/offline installation and exact conformance/isolation/platform evidence for selected language.",
+      "reconsideration": "Measured packaging, security, performance or maintainer burden materially changes the comparison."
+    },
+    {
+      "id": "FQ-010",
+      "disposition": "Deferred for evidence",
+      "answer": "Prefer thin class-sensitive versioned provider profiles; do not reuse read-only contracts for hidden execution or select a common version prematurely.",
+      "owner": "Octon Integration Lead and capability maintainers",
+      "source": {
+        "repository": "plectarium-family",
+        "path": "standalone-capability-family-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "FQ-010"
+      },
+      "decision": {
+        "repository": "plectarium-family",
+        "path": ".agent/decisions/DEC-0008-independent-interfaces-and-language-policy.md"
+      },
+      "analysis": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/family-options.md",
+        "anchor": "FQ-010"
+      },
+      "backlog": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "FB-04"
+      },
+      "next_action": "Inspect exact current host contract and run UCA, Verification and UI/Runtime pilots with a non-Octon consumer.",
+      "resolution_criterion": "Typed effects/permissions, denial, cancellation and recovery work; host plus family architecture/security reviews accept changed semantics.",
+      "reconsideration": "Actual host contracts show profile reuse is unsafe or separate adapters are simpler."
+    },
+    {
+      "id": "FQ-011",
+      "disposition": "Deferred for evidence",
+      "answer": "Retain canonical skill sources with deterministic minimal host adapters; defer common-generator extraction.",
+      "owner": "Agent Interface Lead and capability maintainers",
+      "source": {
+        "repository": "plectarium-family",
+        "path": "standalone-capability-family-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "FQ-011"
+      },
+      "decision": {
+        "repository": "plectarium-family",
+        "path": ".agent/decisions/DEC-0008-independent-interfaces-and-language-policy.md"
+      },
+      "analysis": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/family-options.md",
+        "anchor": "FQ-011"
+      },
+      "backlog": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "FB-07"
+      },
+      "next_action": "Test install/routing/behavior in four actual supported host versions and measure repeated generator needs.",
+      "resolution_criterion": "Four-host positive/negative receipts, deterministic output and extraction ADR; no hidden install or authority expansion.",
+      "reconsideration": "Host divergence or stable repeated implemented needs changes maintenance economics."
+    },
+    {
+      "id": "FQ-012",
+      "disposition": "External decision required",
+      "answer": "Recommend Apache-2.0 for owned packet/seeds with explicit exceptions; existing licensing remains unchanged.",
+      "owner": "Project Owner and qualified legal/IP reviewer",
+      "source": {
+        "repository": "plectarium-family",
+        "path": "standalone-capability-family-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "FQ-012"
+      },
+      "decision": {
+        "repository": "plectarium-family",
+        "path": ".agent/decisions/DEC-0009-trust-production-and-licensing-gates.md"
+      },
+      "analysis": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/family-options.md",
+        "anchor": "FQ-012"
+      },
+      "backlog": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "FB-10"
+      },
+      "next_action": "Inventory provenance/rights/notices and decide outbound, contribution and generated-output terms.",
+      "resolution_criterion": "Explicit owner/legal decision and scoped LICENSE/NOTICE adoption before intended redistribution.",
+      "reconsideration": "Rights inventory or business policy favors split terms or excluded assets."
+    },
+    {
+      "id": "OQ-001",
+      "disposition": "Proposed",
+      "answer": "Prefer eventual suite binary plectarium and verified publisher-qualified packages; retain internal IDs and avoid speculative aliases.",
+      "owner": "Suite Product, Interface and Distribution Owners",
+      "source": {
+        "repository": "plectarium",
+        "path": "plectarium-product-build-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "OQ-001"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0005-source-change-workflow-and-semantic-parity.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/workflow-options.md",
+        "anchor": "OQ-001"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-10"
+      },
+      "next_action": "Complete required-channel ownership/collision/usability/migration review using real distribution artifacts.",
+      "resolution_criterion": "Normalized registry/PATH and clean-host install/help/update/uninstall/rollback tests plus owner-selected names; 404 is not ownership.",
+      "reconsideration": "Collision or confusing interface requires a separately reviewed public alias."
+    },
+    {
+      "id": "OQ-002",
+      "disposition": "Provisional",
+      "answer": "Use OS principal/local tenant offline and configured OIDC for multiuser; deterministic suite policy behind a provider port.",
+      "owner": "Suite Identity and Security Owners",
+      "source": {
+        "repository": "plectarium",
+        "path": "plectarium-product-build-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "OQ-002"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0006-mode-boundaries-and-uncertain-effects.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/technology-options.md",
+        "anchor": "OQ-002"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-02"
+      },
+      "next_action": "Implement and test principal/tenant/approval mappings; gather enterprise criteria before choosing a commercial provider.",
+      "resolution_criterion": "Issuer/audience/nonce/tenant/revocation/self-approval/runner tests pass; no IdP required for offline local operation.",
+      "reconsideration": "Policy complexity or customer federation/residency/cost needs justify another bounded provider."
+    },
+    {
+      "id": "OQ-003",
+      "disposition": "Provisional",
+      "answer": "Use patched SQLite/filesystem locally and PostgreSQL with DB work/outbox plus object-storage port for server modes.",
+      "owner": "Suite Architecture and Operations Owners",
+      "source": {
+        "repository": "plectarium",
+        "path": "plectarium-product-build-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "OQ-003"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0007-technology-profiles-and-operating-targets.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/technology-options.md",
+        "anchor": "OQ-003"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-05"
+      },
+      "next_action": "Qualify exact versions/providers against common transactions, failures, load and restore corpus.",
+      "resolution_criterion": "Atomic intent/fence recovery, no partial verified bytes, tenant safety, bounded streaming and measured performance; patched WAL prerequisite where used.",
+      "reconsideration": "Contention, HA/local multiprocess needs, provider semantics or operational burden changes requirements."
+    },
+    {
+      "id": "OQ-004",
+      "disposition": "Proposed",
+      "answer": "Prefer local integrity and explicit cross-boundary signing roles; authenticate runners and require hardware attestation only for justified tiers.",
+      "owner": "Suite Security and Provenance Owners with family contract owners",
+      "source": {
+        "repository": "plectarium",
+        "path": "plectarium-product-build-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "OQ-004"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0006-mode-boundaries-and-uncertain-effects.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/technology-options.md",
+        "anchor": "OQ-004"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-04"
+      },
+      "next_action": "Review exact mode trust/key/attestation policy and complete required CI/Octon/offline verification pilots.",
+      "resolution_criterion": "Wrong role/root/tenant, expiry/revocation/replay/key loss and signer interoperability pass; required profile adoption and no family wire fork.",
+      "reconsideration": "Threat, hardware support, confidentiality or key operations changes required assurance tier."
+    },
+    {
+      "id": "OQ-005",
+      "disposition": "External decision required",
+      "answer": "Use explicit typed tenant retention/residency/purge/hold policy; invent no universal durations or legal defaults.",
+      "owner": "Product, Privacy, qualified Legal and tenant data owners",
+      "source": {
+        "repository": "plectarium",
+        "path": "plectarium-product-build-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "OQ-005"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0007-technology-profiles-and-operating-targets.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/technology-options.md",
+        "anchor": "OQ-005"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-09"
+      },
+      "next_action": "Approve a per-data-class policy matrix including exports, backups, quarantine and restore behavior.",
+      "resolution_criterion": "Named owner/qualified review plus purge/hold/no-resurrection tests before organizational/privacy-ready admission.",
+      "reconsideration": "New jurisdiction, customer contract, data class or provider."
+    },
+    {
+      "id": "OQ-006",
+      "disposition": "Deferred for evidence",
+      "answer": "Use candidate engineering objectives for experiments; defer committed SLO/RPO/RTO until measured workload and owner budget decisions.",
+      "owner": "Product and Operations Owners",
+      "source": {
+        "repository": "plectarium",
+        "path": "plectarium-product-build-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "OQ-006"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0007-technology-profiles-and-operating-targets.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/technology-options.md",
+        "anchor": "OQ-006"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-09"
+      },
+      "next_action": "Measure declared loads/failures/restores, define SLIs/dependency budgets and compare availability/cost targets.",
+      "resolution_criterion": "Exact SLI definitions, measured capacity/recovery and approved staffing/cost/targets; no prototype extrapolation.",
+      "reconsideration": "Measured workload, dependency or customer requirement changes service budget."
+    },
+    {
+      "id": "OQ-007",
+      "disposition": "Proposed",
+      "answer": "Prefer explicit verified offline root/update closure and separately approved execution/result transfer with replay/rollback protection.",
+      "owner": "Distribution, Security and family contract owners",
+      "source": {
+        "repository": "plectarium",
+        "path": "plectarium-product-build-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "OQ-007"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0006-mode-boundaries-and-uncertain-effects.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/technology-options.md",
+        "anchor": "OQ-007"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-04"
+      },
+      "next_action": "Accept exact transfer/trust/bootstrap contract and mode threat review before implementing key/bootstrap behavior.",
+      "resolution_criterion": "Root/role/expiry/clock/replay/rollback/key-loss/ledger restore tests pass; no network fallback or restored stale authority.",
+      "reconsideration": "Offline revocation/clock/recovery constraints make the selected trust design inadequate."
+    },
+    {
+      "id": "OQ-008",
+      "disposition": "Deferred for evidence",
+      "answer": "Keep supported BOM empty/unassessed; admit exact real artifacts only after standalone/suite and mode qualification.",
+      "owner": "Suite Release Owner and capability maintainers",
+      "source": {
+        "repository": "plectarium",
+        "path": "plectarium-product-build-packet-v1/OPEN-QUESTIONS.md",
+        "anchor": "OQ-008"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0005-source-change-workflow-and-semantic-parity.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/workflow-options.md",
+        "anchor": "OQ-008"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-10"
+      },
+      "next_action": "Qualify candidate Verity S2, then Verity/Titra/Ortha composition, preserving actual producer profiles.",
+      "resolution_criterion": "Immutable distribution/platform/contract/profile/operation/mode entries with fresh parity, migration, security and release evidence and owner review.",
+      "reconsideration": "Different capability qualifies first or actual compatibility/cost changes candidate order."
+    },
+    {
+      "id": "A01",
+      "disposition": "Accepted",
+      "answer": "Make exact-source-change review easier for maintainers with Verity/Titra evidence and Ortha conformance; S2 first proves one complete capability path.",
+      "owner": "Suite Product/Architecture with first-three maintainers",
+      "source": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/additional-questions.md",
+        "anchor": "A01"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0005-source-change-workflow-and-semantic-parity.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/workflow-options.md",
+        "anchor": "A01"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-07"
+      },
+      "next_action": "Qualify S2, then SC2 on frozen source/requirements; measure reviewer task completion and effort.",
+      "resolution_criterion": "Complete attributable evidence package with visible conflicts/gaps; human/harness owns merge; no mature-release shortcut.",
+      "reconsideration": "Observed user needs or integration burden disproves workflow priority."
+    },
+    {
+      "id": "A02",
+      "disposition": "Accepted",
+      "answer": "Use one engine and equivalent effective inputs/permissions; preserve admissible native evidence, completion and provenance, with independent install/diagnostics/export.",
+      "owner": "Capability owners and suite adapter/Evaluation owners",
+      "source": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/additional-questions.md",
+        "anchor": "A02"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0005-source-change-workflow-and-semantic-parity.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/workflow-options.md",
+        "anchor": "A02"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-06"
+      },
+      "next_action": "Run clean-host standalone and paired suite conformance; reject known secret-bearing native/raw input from normal storage/export.",
+      "resolution_criterion": "Domain invariants agree; native admissible bytes preserved; operational differences explained; missing tools/denied work truthful; no suite/account dependency.",
+      "reconsideration": "A domain or platform cannot support the claimed effective equivalence."
+    },
+    {
+      "id": "A03",
+      "disposition": "Accepted",
+      "answer": "Humans/harnesses select and authorize work; suite schedules explicit approved steps; capabilities own interpretations and evidence requests; downstream actions stay separate.",
+      "owner": "Suite Product/Policy and external authority owners",
+      "source": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/additional-questions.md",
+        "anchor": "A03"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0005-source-change-workflow-and-semantic-parity.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/workflow-options.md",
+        "anchor": "A03"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-07"
+      },
+      "next_action": "Implement explicit workflow/step records and new-plan approval for material additional evidence needs.",
+      "resolution_criterion": "No automatic domain consensus or result-triggered action; actor, request, plan and permission trail survives conflict/retry.",
+      "reconsideration": "A real workflow needs additional bounded delegation, requiring explicit authority analysis."
+    },
+    {
+      "id": "A04",
+      "disposition": "Provisional",
+      "answer": "Bind results through qualified domain-specific subject/revision/config/environment/scope profiles and separate applicability/compatibility/availability assessments.",
+      "owner": "Producer and consumer maintainers; suite artifact/catalog owners",
+      "source": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/additional-questions.md",
+        "anchor": "A04"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0005-source-change-workflow-and-semantic-parity.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/workflow-options.md",
+        "anchor": "A04"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-01"
+      },
+      "next_action": "Freeze profile comparison matrices and qualify native imports; preserve stale/partial/conflicting/missing outcomes.",
+      "resolution_criterion": "Wrong revision/dirty bytes/config/workload/scope, absent metadata and incompatible producer cases cannot satisfy a broader claim.",
+      "reconsideration": "Observed dependency boundaries or domain semantics require a profile successor."
+    },
+    {
+      "id": "A05",
+      "disposition": "Accepted",
+      "answer": "Keep family/capability/suite versions independent with exact supported profiles, explicit migrations/deprecation and rollback retaining originals and active locks.",
+      "owner": "Family contract, capability release and suite Release Owners",
+      "source": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/additional-questions.md",
+        "anchor": "A05"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0005-source-change-workflow-and-semantic-parity.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/workflow-options.md",
+        "anchor": "A05"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-01"
+      },
+      "next_action": "Exercise upgrade/rollback and unsupported schema/profile cases before new BOM admission.",
+      "resolution_criterion": "No automatic pin upgrade, semantic coercion, erased provenance or revived revoked authority; consumer-owned transformation receipts.",
+      "reconsideration": "Repeated compatibility/migration costs justify a smaller or differently versioned boundary."
+    },
+    {
+      "id": "A06",
+      "disposition": "Accepted",
+      "answer": "Retain production/implementation evidence gates; distinguish schema stabilization from optional SDK extraction and prefer conformance corpus first.",
+      "owner": "Family Architecture/Security and suite consumer owners",
+      "source": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/additional-questions.md",
+        "anchor": "A06"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0005-source-change-workflow-and-semantic-parity.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/workflow-options.md",
+        "anchor": "A06"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-01"
+      },
+      "next_action": "Route actual multi-capability evidence to family FB-08/09; do not extract from documentation similarity.",
+      "resolution_criterion": "Named production/producer/consumer thresholds, non-Octon use, migrations, total-maintenance evidence and accepted owning ADR before promotion/extraction.",
+      "reconsideration": "Implemented repeated common needs meet existing gate or reveal a material source conflict."
+    },
+    {
+      "id": "A07",
+      "disposition": "Provisional",
+      "answer": "Enforce at control-plane, store/broker, runner, capability and OS/tool/provider boundaries; prefer VM isolation for hostile hosted execution pending qualification.",
+      "owner": "Suite Security/Runner, capability/tool and environment owners",
+      "source": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/additional-questions.md",
+        "anchor": "A07"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0006-mode-boundaries-and-uncertain-effects.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/technology-options.md",
+        "anchor": "A07"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-02"
+      },
+      "next_action": "Run negative boundary tests per mode/profile and document trusted-host residuals.",
+      "resolution_criterion": "No tenant/secret/egress/path/resource escape from declared profiles; unavailable required controls refuse; no declaration-as-sandbox claim.",
+      "reconsideration": "Equivalent containment with lower cost or a changed threat requires revised isolation choice."
+    },
+    {
+      "id": "A08",
+      "disposition": "Accepted",
+      "answer": "Separate control durability from effect outcome: hold/reconcile lost success, retry only replay-safe or durably idempotent work, retain cancellation uncertainty.",
+      "owner": "Suite Jobs/Runner/Policy and underlying tool owners",
+      "source": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/additional-questions.md",
+        "anchor": "A08"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0006-mode-boundaries-and-uncertain-effects.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/technology-options.md",
+        "anchor": "A08"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-03"
+      },
+      "next_action": "Adopt versioned attempt/effect annotation then test crash/report/upload/cancel/restore boundaries.",
+      "resolution_criterion": "Effect-before-report cannot blindly retry; stale fences cannot finalize; downstream keys bind logical operation; no invented current enum or exactly-once claim.",
+      "reconsideration": "New tool semantics or recovery evidence changes replay-safety classification."
+    },
+    {
+      "id": "A09",
+      "disposition": "Accepted",
+      "answer": "Deliver local S2 first and retain all five modes for supported mature v1, with offline/no-account install, explicit credentials/updates/export/recovery.",
+      "owner": "Suite Distribution/Operations/Security and capability packagers",
+      "source": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/additional-questions.md",
+        "anchor": "A09"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0006-mode-boundaries-and-uncertain-effects.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/technology-options.md",
+        "anchor": "A09"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-08"
+      },
+      "next_action": "Qualify exact mode/platform/profile matrix and interrupted install/update/trust/data recovery.",
+      "resolution_criterion": "All required mode gates pass before mature v1; offline operation makes no hidden account/network call and preserves original semantics.",
+      "reconsideration": "Customer/platform constraints require explicit target successor or additional supported combinations."
+    },
+    {
+      "id": "A10",
+      "disposition": "Provisional",
+      "answer": "Use explicit workload/cost/portability envelopes to test Python modular services/CLI and mode-specific storage; label every estimate and target.",
+      "owner": "Suite Architecture/Product/Operations",
+      "source": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/additional-questions.md",
+        "anchor": "A10"
+      },
+      "decision": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0007-technology-profiles-and-operating-targets.md"
+      },
+      "analysis": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/technology-options.md",
+        "anchor": "A10"
+      },
+      "backlog": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/backlog.md",
+        "anchor": "SB-09"
+      },
+      "next_action": "Measure SC1/SC2 at 0.1x/1x/10x, job durations and duty cycles; qualify packaging and recoverability before commitments.",
+      "resolution_criterion": "Recorded hardware/versions/percentiles/errors/queue/bytes/resources/cost assumptions; no synthetic result presented as throughput or SLA.",
+      "reconsideration": "Measured latency/packaging/security/staffing or workload invalidates the preferred choices."
+    }
+  ]
+}

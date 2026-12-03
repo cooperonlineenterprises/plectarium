@@ -1,0 +1,442 @@
+{
+  "purpose": "Independent systems-verification findings; design closure and runtime qualification are separate.",
+  "date": "2026-09-26",
+  "coordinator_independence": "Coordinating lead authored prior design; three fresh named reviewers did not.",
+  "reviewers": [
+    "vnv_workflow",
+    "vnv_technology",
+    "vnv_adoption"
+  ],
+  "review_areas": [
+    "requirements",
+    "boundaries_and_removal",
+    "failure_recovery",
+    "technology_operations",
+    "evidence_adoption",
+    "finding_resolution",
+    "validation_handoff"
+  ],
+  "original_questions_audited": 30,
+  "original_decisions_audited": 6,
+  "findings": [
+    {
+      "id": "VNV-01",
+      "reviewer_finding": "VW-01",
+      "severity": "P1",
+      "severity_scope": "Priority before relying on affected design boundary, not a shipped-product exploit claim.",
+      "title": "Planning code lacks an independently enforced bootstrap admission",
+      "requirements": [
+        "R1",
+        "R4"
+      ],
+      "questions": [
+        "A02",
+        "A03",
+        "A07",
+        "A09"
+      ],
+      "original_location": "spec/request-plan-and-approval.md:5-15; workflow-options.md:91-94; technology-options.md:69-76",
+      "evidence": "Untrusted plan code runs before its required plan-bound lease exists; ambient execution violates confinement and refusing all plans stalls the workflow.",
+      "practical_consequence": "A literal implementation either executes untrusted planner code with ambient rights or cannot reach plan approval.",
+      "smallest_correction": "Add fixed caller/policy admission binding exact artifact/request/inputs/argv/environment/profile and independent runner/OS confinement before plan generation.",
+      "owner": "Security/Policy/Runner",
+      "review": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/workflow-review.md"
+      },
+      "correction": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/design-corrections.md",
+        "anchor": "VNV-01"
+      },
+      "followup": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/follow-up.md",
+        "anchor": "VP-01"
+      },
+      "design_closure_criterion": "Trace two non-interchangeable invocation classes; hostile plan/doctor tests and unavailable-profile refusal before execution claims.",
+      "design_disposition": "corrected_and_independently_reviewed",
+      "runtime_qualification": "not_established",
+      "remaining_work": "Versioned contracts/implementation or actual profile/user evidence in the owning follow-up; document correction does not pass those gates.",
+      "adoption": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0008-admission-recovery-and-owner-gates.md"
+      }
+    },
+    {
+      "id": "VNV-02",
+      "reviewer_finding": "VW-02",
+      "severity": "P2",
+      "severity_scope": "Priority before relying on affected design boundary, not a shipped-product exploit claim.",
+      "title": "Deduplication lifetime is disconnected from purge and admission",
+      "requirements": [
+        "R4",
+        "R5",
+        "R6"
+      ],
+      "questions": [
+        "A08",
+        "OQ-005",
+        "OQ-007"
+      ],
+      "original_location": "spec/failure-recovery-and-idempotency.md:5-7; technology-options.md:153-175,577-591; backlog.md SB-03/SB-09",
+      "evidence": "After key/digest control metadata is purged, a delayed same-key request is indistinguishable from a new invocation and can execute twice.",
+      "practical_consequence": "Configured retention can silently duplicate prior work or forget changed-request conflicts.",
+      "smallest_correction": "Link verifiable issuance/admission horizons to minimal retained bindings or effective namespace refusal; result purge never authorizes rerun.",
+      "owner": "Jobs/Policy and Privacy/Retention",
+      "review": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/workflow-review.md"
+      },
+      "correction": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/design-corrections.md",
+        "anchor": "VNV-02"
+      },
+      "followup": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/follow-up.md",
+        "anchor": "VP-02"
+      },
+      "design_closure_criterion": "Same/conflicting key after byte purge, control loss/expiry, delayed/offline delivery and namespace reset is resolved/refused without duplicate work.",
+      "design_disposition": "corrected_and_independently_reviewed",
+      "runtime_qualification": "not_established",
+      "remaining_work": "Versioned contracts/implementation or actual profile/user evidence in the owning follow-up; document correction does not pass those gates.",
+      "adoption": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0008-admission-recovery-and-owner-gates.md"
+      }
+    },
+    {
+      "id": "VNV-03",
+      "reviewer_finding": "VT-01",
+      "severity": "P1",
+      "severity_scope": "Priority before relying on affected design boundary, not a shipped-product exploit claim.",
+      "title": "A restored ledger cannot prove current authority or restrictions",
+      "requirements": [
+        "R4",
+        "R5",
+        "R6"
+      ],
+      "questions": [
+        "A05",
+        "A08",
+        "A09",
+        "OQ-004",
+        "OQ-005",
+        "OQ-006",
+        "OQ-007"
+      ],
+      "original_location": "technology-options.md:170,586,723-747; question-register.json OQ-007",
+      "evidence": "Restored epoch7 incremented to8 accepts old live epoch8 token, loses consumed nonce/trust floors and resurrects later-purged bytes.",
+      "practical_consequence": "Internally valid restored state can revive old authority, replay consumed work, admit stale trust and redisclose deleted bytes.",
+      "smallest_correction": "Independent current recovery authority or explicitly admitted fresh generation; reconcile all old execution and separately current privacy/trust restrictions; otherwise withhold operations/access.",
+      "owner": "Operations/Security/Jobs/Runner/Privacy",
+      "review": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/technology-review.md"
+      },
+      "correction": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/design-corrections.md",
+        "anchor": "VNV-03"
+      },
+      "followup": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/follow-up.md",
+        "anchor": "VP-03"
+      },
+      "design_closure_criterion": "Stale-but-present full snapshots and surviving old authority cannot replay or redisclose; missing current anchor/restrictions refuses dependent recovery.",
+      "design_disposition": "corrected_and_independently_reviewed",
+      "runtime_qualification": "not_established",
+      "remaining_work": "Versioned contracts/implementation or actual profile/user evidence in the owning follow-up; document correction does not pass those gates.",
+      "adoption": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0008-admission-recovery-and-owner-gates.md"
+      }
+    },
+    {
+      "id": "VNV-04",
+      "reviewer_finding": "VT-02",
+      "severity": "P1",
+      "severity_scope": "Priority before relying on affected design boundary, not a shipped-product exploit claim.",
+      "title": "Publication and deletion lack a shared authoritative transition",
+      "requirements": [
+        "R2",
+        "R5",
+        "R6"
+      ],
+      "questions": [
+        "A04",
+        "A08",
+        "OQ-003",
+        "OQ-005"
+      ],
+      "original_location": "technology-options.md:156,442; backlog.md:75",
+      "evidence": "GC deletes verified bytes before SQL CAS finalization; final state has an accepted reference with absent bytes.",
+      "practical_consequence": "An accepted result can reference already deleted bytes despite individually atomic SQL/object operations.",
+      "smallest_correction": "Serialize publication reservations/reference rights and GC/deletion claims; bind exact object generations and exclude provider lifecycle bypass.",
+      "owner": "Artifact Catalog/Jobs/Operations/Privacy",
+      "review": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/technology-review.md"
+      },
+      "correction": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/design-corrections.md",
+        "anchor": "VNV-04"
+      },
+      "followup": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/follow-up.md",
+        "anchor": "VP-04"
+      },
+      "design_closure_criterion": "Actual adapter interleavings reject unavailable finalization; referenced/reserved objects cannot be collected outside authorized lifecycle.",
+      "design_disposition": "corrected_and_independently_reviewed",
+      "runtime_qualification": "not_established",
+      "remaining_work": "Versioned contracts/implementation or actual profile/user evidence in the owning follow-up; document correction does not pass those gates.",
+      "adoption": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0008-admission-recovery-and-owner-gates.md"
+      }
+    },
+    {
+      "id": "VNV-05",
+      "reviewer_finding": "VA-01",
+      "severity": "P2",
+      "severity_scope": "Priority before relying on affected design boundary, not a shipped-product exploit claim.",
+      "title": "Suite trust adoption inherits unrelated family/Octon gates",
+      "requirements": [
+        "R1",
+        "R3",
+        "R7",
+        "R8"
+      ],
+      "questions": [
+        "FQ-005",
+        "FQ-010",
+        "OQ-004",
+        "OQ-007",
+        "A09"
+      ],
+      "original_location": "technology-options.md:530-538,749-753,774,777; suite backlog.md:54-65",
+      "evidence": "A suite-only offline approval/update capsule is blocked on family producer policy and Octon pilots although neither owns that suite object.",
+      "practical_consequence": "Independent suite-only delivery is unnecessarily coupled to unrelated host/shared-policy evidence and object ownership is blurred.",
+      "smallest_correction": "Separate suite update/approval/transfer, native producer-result and actual host-integration object/owner/gate tracks; preserve all original family gates.",
+      "owner": "Suite Security/Distribution/Policy; family producer/host owners",
+      "review": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/verification/adoption-review.md"
+      },
+      "correction": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/design-corrections.md",
+        "anchor": "VNV-05"
+      },
+      "followup": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/follow-up.md",
+        "anchor": "VP-05"
+      },
+      "design_closure_criterion": "Suite-only trace reaches its own adopted contract/security gate without unrelated host dependency; family signing/provider gates remain intact.",
+      "design_disposition": "corrected_and_independently_reviewed",
+      "runtime_qualification": "not_established",
+      "remaining_work": "Versioned contracts/implementation or actual profile/user evidence in the owning follow-up; document correction does not pass those gates.",
+      "adoption": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0008-admission-recovery-and-owner-gates.md"
+      }
+    },
+    {
+      "id": "VNV-06",
+      "reviewer_finding": "VA-02",
+      "severity": "P2",
+      "severity_scope": "Priority before relying on affected design boundary, not a shipped-product exploit claim.",
+      "title": "Local S2 prerequisites are ambiguous across mature infrastructure",
+      "requirements": [
+        "R3",
+        "R8"
+      ],
+      "questions": [
+        "A01",
+        "A09",
+        "OQ-002",
+        "OQ-003",
+        "OQ-007"
+      ],
+      "original_location": "suite backlog.md:25-36,54-65,70-92",
+      "evidence": "SB-06 depends on packages bundling both stores and remote identity/transfer as applicable; implementer cannot derive exact local exit path.",
+      "practical_consequence": "Implementers may block local learning on mature infrastructure or omit undefined prerequisites.",
+      "smallest_correction": "Adopt explicit L0-L5 local dependencies/receipts and separately named later server/remote/customer/airgap branches.",
+      "owner": "Suite Architecture/Evaluation",
+      "review": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/verification/adoption-review.md"
+      },
+      "correction": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/design-corrections.md",
+        "anchor": "VNV-06"
+      },
+      "followup": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/follow-up.md",
+        "anchor": "VP-06"
+      },
+      "design_closure_criterion": "No-account/no-network complete and adverse local trace identifies every prerequisite without unspecified applicability; all mature gates remain reachable.",
+      "design_disposition": "corrected_and_independently_reviewed",
+      "runtime_qualification": "not_established",
+      "remaining_work": "Versioned contracts/implementation or actual profile/user evidence in the owning follow-up; document correction does not pass those gates.",
+      "adoption": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0008-admission-recovery-and-owner-gates.md"
+      }
+    },
+    {
+      "id": "VNV-07",
+      "reviewer_finding": "VA-03",
+      "severity": "P2",
+      "severity_scope": "Priority before relying on affected design boundary, not a shipped-product exploit claim.",
+      "title": "First-workflow comparison omits a credible narrower conformance preview",
+      "requirements": [
+        "R3",
+        "R8"
+      ],
+      "questions": [
+        "A01"
+      ],
+      "original_location": "workflow-options.md:229-257; suite DEC-0005:21-29,40-42",
+      "evidence": "Titra-to-Ortha preserves a narrower conformance task while reducing a conditional Verity import edge; family sequence alone does not prove reviewer benefit.",
+      "practical_consequence": "The first useful preview can be unnecessarily delayed and product benefit inferred from architecture sequence rather than observed reviewer work.",
+      "smallest_correction": "Compare narrower preview and manual baseline, retain full requested three-domain target and define falsifiable correctness/coordination-step criteria.",
+      "owner": "Suite Product/Evaluation and capability consumers",
+      "review": {
+        "repository": "plectarium-family",
+        "path": "docs/architecture/2026-09-26/verification/adoption-review.md"
+      },
+      "correction": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/design-corrections.md",
+        "anchor": "VNV-07"
+      },
+      "followup": {
+        "repository": "plectarium",
+        "path": "docs/architecture/2026-09-26/verification/follow-up.md",
+        "anchor": "VP-07"
+      },
+      "design_closure_criterion": "Nearby alternatives and omitted value are explicit; actual fixed-case review can falsify benefit; no usability study or target replacement is inferred.",
+      "design_disposition": "corrected_and_independently_reviewed",
+      "runtime_qualification": "not_established",
+      "remaining_work": "Versioned contracts/implementation or actual profile/user evidence in the owning follow-up; document correction does not pass those gates.",
+      "adoption": {
+        "repository": "plectarium",
+        "path": ".agent/decisions/DEC-0008-admission-recovery-and-owner-gates.md"
+      }
+    }
+  ],
+  "failure_coverage": [
+    {
+      "id": "FC-01",
+      "case": "External effect succeeds before report",
+      "design_assessment": "Existing hold/reconcile rule is sound; only authoritative receipt/absence supports a fact. Human permission cannot prove absence.",
+      "related_findings": [
+        "VNV-02",
+        "VNV-03"
+      ],
+      "evidence_limit": "Prior X1 re-inspected; new review does not execute an actual external effect."
+    },
+    {
+      "id": "FC-02",
+      "case": "Duplicate delivery/retry crosses idempotency boundary",
+      "design_assessment": "Correct suite horizon/purge coupling and independently enforced downstream key retention.",
+      "related_findings": [
+        "VNV-02"
+      ],
+      "evidence_limit": "Concrete key-loss trace; no actual Jobs service exists."
+    },
+    {
+      "id": "FC-03",
+      "case": "Approval expires or is revoked before execution",
+      "design_assessment": "Existing recheck rule retained; start ordering, visibility bounds, deadlines and partitions are explicit offered-profile acceptance.",
+      "related_findings": [
+        "VNV-01"
+      ],
+      "evidence_limit": "Read-only trace; no real lease/revocation race test."
+    },
+    {
+      "id": "FC-04",
+      "case": "Process survives lease/cancellation",
+      "design_assessment": "Do not infer death/rollback; contain/reconcile actual process, credential and effects, including after recovery.",
+      "related_findings": [
+        "VNV-03"
+      ],
+      "evidence_limit": "Process-kill experiment tests only owned child SQL crash boundaries, not runner containment."
+    },
+    {
+      "id": "FC-05",
+      "case": "Faulty or malicious runner/tool",
+      "design_assessment": "Independent pre-plan and runtime enforcement, exact identities, least privilege and residual privileged-host trust.",
+      "related_findings": [
+        "VNV-01"
+      ],
+      "evidence_limit": "Hostile implementation tests specified, not executed."
+    },
+    {
+      "id": "FC-06",
+      "case": "Different subject/revision/configuration/environment/scope",
+      "design_assessment": "Existing exact domain profiles and consumer-owned binding rules remain; unknown mappings do not satisfy broader claims.",
+      "related_findings": [
+        "VNV-04"
+      ],
+      "evidence_limit": "Source/spec/fixture inspection only; no actual producer interoperability."
+    },
+    {
+      "id": "FC-07",
+      "case": "Stale/partial/conflicting/missing/incompatible results",
+      "design_assessment": "Independent verification dimensions retained; publication/delete cannot fabricate current bytes.",
+      "related_findings": [
+        "VNV-04"
+      ],
+      "evidence_limit": "Deterministic publication/GC counterexample and guarded schedules executed."
+    },
+    {
+      "id": "FC-08",
+      "case": "Secret or malicious bundle",
+      "design_assessment": "Reject known secrets from normal durable/export paths, sanitize before identity or new attributable derivative; enforce archive/resource/active-content boundaries.",
+      "related_findings": [
+        "VNV-01"
+      ],
+      "evidence_limit": "Existing obligations inspected; no perfect detector or penetration test claimed."
+    },
+    {
+      "id": "FC-09",
+      "case": "Upgrade/rollback changes trust/contracts/active work",
+      "design_assessment": "Exact locked identities and explicit migrations retained; independent current trust and separate owner gates are required.",
+      "related_findings": [
+        "VNV-03",
+        "VNV-05"
+      ],
+      "evidence_limit": "Rollback model executed; no real update/signing/migration qualification."
+    },
+    {
+      "id": "FC-10",
+      "case": "Backup resurrects leases/permissions/deleted data",
+      "design_assessment": "Independent recovery authority and current deletion/restriction facts; quarantine/refuse if unavailable.",
+      "related_findings": [
+        "VNV-03"
+      ],
+      "evidence_limit": "Stale full-state model reproduced token/nonce/trust/data resurrection; process tests only characterize exact SQL phases."
+    },
+    {
+      "id": "FC-11",
+      "case": "Offline current time/revocation/dependency information absent",
+      "design_assessment": "Admitted snapshot/window cannot claim later remote revocation; unknown expiry/clock/trust/ledger/dependency refuses dependent action.",
+      "related_findings": [
+        "VNV-03",
+        "VNV-05"
+      ],
+      "evidence_limit": "Design trace, no secure-clock/offline operational or host pilot."
+    }
+  ],
+  "adoption_scope": "DEC-0008 and packet ADR-008 adopt design corrections; all implementation/wire/pilot/owner gates remain."
+}

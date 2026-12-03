@@ -105,3 +105,8 @@ decisions:
     title: Bounded internal contract foundation
     decision: Exact offline schema pins and an explicitly versioned internal canonical encoding precede control-plane implementation; structural receipts grant no authority.
     adr: ADR-007
+  - id: PLEC-022
+    status: ACCEPTED
+    title: Complete admission and recovery responsibilities
+    decision: Independently admit planning code; bind deduplication to admission and retention; preserve independently current recovery authority; serialize publication and deletion; keep suite trust gates separate from shared producer policy. Exact new wire contracts and qualification remain gated.
+    adr: ADR-008

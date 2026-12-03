@@ -3,8 +3,19 @@
 ## Idempotency
 
 An idempotency key is scoped by tenant and operation. It binds the canonical
-request digest. Reuse with identical semantics returns the existing result;
-reuse with different semantics is a conflict and security signal.
+request digest. Within its admitted horizon, reuse with identical semantics
+resolves the existing invocation and any available result; reuse with different
+semantics is a conflict and security signal. Purged results remain unavailable,
+not permission to execute again. Unknown/expired admission or lost key state
+refuses instead of treating absence as a new invocation.
+
+Jobs/Policy and Privacy must couple submission/retry/offline horizons to retained
+minimal deduplication identity or an effective issuance-namespace invalidation at
+every relevant executor. An empty lookup cannot determine the age of an arbitrary
+key; the accepted protocol must make its horizon verifiable or retain sufficient
+state for all still-admissible keys. No perpetual or numeric legal retention
+default is implied. ADR-008 defines the correction; exact wire/tombstone fields
+require versioned contract acceptance and qualification before implementation.
 
 ## Retry
 
@@ -33,3 +44,12 @@ Reconciliation compares transactional state, event history, leases, runner
 reports, and uploaded content. Backup/restore must preserve content identity,
 tenant authorization, monotonic revisions, fencing epochs, and audit ordering.
 Restored stale leases cannot execute.
+
+A stale-but-present restored ledger cannot attest its own currentness. Recovery
+requires an authority/high-water outside the rollback domain, or an explicitly
+authorized non-reused trust generation admitted by all relevant enforcers.
+Otherwise scheduling remains disabled. Reconcile live processes, external
+credentials/effects and consumed invocation state; generation reset cannot undo
+them. Current deletion/restriction/revocation facts also need an independent
+source, or restored content remains withheld from normal access/export. See
+ADR-008; a restored key or incremented counter alone supplies no freshness proof.

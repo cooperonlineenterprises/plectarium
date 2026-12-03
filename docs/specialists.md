@@ -19,8 +19,8 @@ Search this guide by character name or by the work you want to do. The owner reg
 | **Eupora · Explore possible approaches** | Broader ecosystem |
 | **Daedala · Design software architecture and choose technologies** | Broader ecosystem |
 | **Zetia · Research a question and trace the evidence** | Broader ecosystem |
-| **Bozzetta · Design and refine interactive websites and browser games** | Standalone pilot · proposed ecosystem specialist |
+| **Bozzie · Design and refine interactive websites, editing tools, and browser games** | Standalone pilot · proposed ecosystem specialist |
 
-Bozzetta’s catalog title is **Bozzetta · Generative Design Intelligence**. It helps a creator develop and critique an experience. Iris verifies a specified build and journey when its browser engine is available. The creator approves a direction.
+Bozzie’s catalog title is **Bozzie · Generative Design Intelligence**. It helps a creator develop and critique an experience. Iris verifies a specified build and journey when its browser engine is available. The creator approves a direction.
 
 A suite support claim requires an exact coordinate and evidence in a supported BOM. For example, “Sibyl found that rollback evidence is missing for this candidate.” The approval record identifies the person or policy that authorized release. [Discovery specification](../plectarium-product-build-packet-v1/spec/catalog-and-discovery.md)

@@ -59,6 +59,26 @@
     },
     {
       "layer": "agent_harness",
+      "path": ".agent/decisions/DEC-0005-source-change-workflow-and-semantic-parity.md",
+      "sha256": "d71eb251e4d326c76a97f83e0535f13985477aabe37a86f9c5779c0adc6bbe14"
+    },
+    {
+      "layer": "agent_harness",
+      "path": ".agent/decisions/DEC-0006-mode-boundaries-and-uncertain-effects.md",
+      "sha256": "1732d2d9af1202e69a4506d8e3d1c76d591770203e1611ff80634a1fa56e7231"
+    },
+    {
+      "layer": "agent_harness",
+      "path": ".agent/decisions/DEC-0007-technology-profiles-and-operating-targets.md",
+      "sha256": "92d603170fb289503d7c1a6b43d6b475359b575961e6b06a86a71447deee0bce"
+    },
+    {
+      "layer": "agent_harness",
+      "path": ".agent/decisions/DEC-0008-admission-recovery-and-owner-gates.md",
+      "sha256": "474a90f6a866746b845a313e5508b84f68697dc601019c7e08c8a09b7ff8faa2"
+    },
+    {
+      "layer": "agent_harness",
       "path": ".agent/decisions/DEC-0009-specialist-discovery.md",
       "sha256": "51c6581dd0addeca5494930556fe5040c504a18122c482c01991391139bd75a0"
     },
@@ -354,6 +374,16 @@
     },
     {
       "layer": "agent_harness",
+      "path": ".agent/evidence/EVD-0013-architecture-decision-pass.md",
+      "sha256": "65e1d0400502500c2616850a7e6a0555519619ef26b23f3cc88305e7ccaf2e05"
+    },
+    {
+      "layer": "agent_harness",
+      "path": ".agent/evidence/EVD-0014-architecture-verification.md",
+      "sha256": "bc38a17dabe392c14182fe7cff66e39ba96df937f1e60fd3385b73b850b293aa"
+    },
+    {
+      "layer": "agent_harness",
       "path": ".agent/evidence/EVD-0015-specialist-discovery.md",
       "sha256": "705562e5f0c5eee44fa876a24feb0a91013f7998ee824ecffdaf9f1cbdb06b81"
     },
@@ -469,6 +499,16 @@
     },
     {
       "layer": "agent_harness",
+      "path": ".agent/reviews/REV-0013-architecture-decision-pass.md",
+      "sha256": "fe2223b3655dd3c3a4a69c996f46df9e9f07e9c1f1ced73fa478d9f7beff59f6"
+    },
+    {
+      "layer": "agent_harness",
+      "path": ".agent/reviews/REV-0014-architecture-verification.md",
+      "sha256": "f273935bac4882f271e3a26181ef41fd6eea49052ba827f704568e28381759ee"
+    },
+    {
+      "layer": "agent_harness",
       "path": ".agent/schema.json",
       "sha256": "941af3249b23df0409e064a89fa1e540efe7c8323ed9500da86bbc3dc03e4ed8"
     },
@@ -515,7 +555,7 @@
     {
       "layer": "agent_harness",
       "path": ".agent/state/current.json",
-      "sha256": "19ad1d4a2b3bfe88e04adbe702b1c626663127fdd93821346e57e66ca40bb941"
+      "sha256": "1a6a72189d57b40997327ed7b842e1c688abc7dac63c6654fb6c80b81f09ffda"
     },
     {
       "layer": "agent_harness",
@@ -546,6 +586,16 @@
       "layer": "agent_harness",
       "path": ".agent/tasks/TASK-0005-contract-foundation.md",
       "sha256": "9a1ac4c5287a474b25344e159b0a591e7c4cc742f1abeb70c6a6b38519b9330b"
+    },
+    {
+      "layer": "agent_harness",
+      "path": ".agent/tasks/TASK-0006-architecture-decision-pass.md",
+      "sha256": "c639ed6b23f26f3a55508acef3811a25954deed118adb9f04d31e1c88a67d4cb"
+    },
+    {
+      "layer": "agent_harness",
+      "path": ".agent/tasks/TASK-0007-architecture-verification.md",
+      "sha256": "ea1a81f3b2c30f79a1c941f8787771c983c1cda26bc1747107dc2d4374c5bd3f"
     },
     {
       "layer": "agent_harness",
@@ -620,7 +670,7 @@
     {
       "layer": "agent_harness",
       "path": ".agent/validators.json",
-      "sha256": "0b0369a0fe49920637f7e82d91505af3bbf6ffdc91fd03984b3b94e2ce92b295"
+      "sha256": "b2e67c9074347cdba2990d1f51688783c71d79cda456a214a72156579111b0a8"
     },
     {
       "layer": "agent_harness",
@@ -675,12 +725,202 @@
     {
       "layer": "project_source",
       "path": "README.md",
-      "sha256": "21b18218314a84c01ad59271ac2043b1f0544937d5441478ba1b209afaf8a1b9"
+      "sha256": "a5513890487a4508d231e271ba252db8e7ce6b818b59789989c90d030f6961be"
     },
     {
       "layer": "project_source",
       "path": "SECURITY.md",
       "sha256": "ba383196c3acc7d3d2c9132cfc24c5d73894f82195d55001b182ee263a430fad"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/README.md",
+      "sha256": "df81004e1050b16fca59931a46983e3e873e08c24933b7a1c948e5a7879d1f8d"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/additional-questions.md",
+      "sha256": "3b7eb1163c589a11b9b1efd539dba13abcb194448603875410f229eac9186568"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/backlog.md",
+      "sha256": "3ea5b587d0956fa0fc66fa7fc2527785283034ef8e97e4bc80297f10da5fcfa5"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/baseline.md",
+      "sha256": "32e3716c04cb4f9ceae847b9f2e6da8a8ae2859761801f411ab7cf3f601bef05"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/change-inventory.json",
+      "sha256": "91d3a0ff2a7d1e0021dbaa04c9cbb4c7e05c7e68a9341e16ad67e8f9e34951c2"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/closeout.md",
+      "sha256": "204e94fe02a8aeb3309f816cb56b9c263308d0e24825fb7907e8acc9d12a273a"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/question-register.json",
+      "sha256": "0528963233960ee8dc03f9b22e89318a4d1c18614bc800c845b06b0f999f47bd"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/question-register.md",
+      "sha256": "ddaa475db5b326b275278c2eb9f1d8cfc883e0cc28ed4c68ed54db100ed09a18"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/target-architecture.md",
+      "sha256": "fa7c1301ef4bbd0e0de4f81191a251f5b441e390a50959036237de4f194e53bc"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/technology-options.md",
+      "sha256": "8376cd7bc31bf0dd9e652a3c52651474db60c3cf4099de4fdcefc84a4a8a5f1d"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/technology-sources.json",
+      "sha256": "f9e90ae1f3eb924e9ecfc021fa6a17552efa0c7ab56ffaf6ee96f014334f44b7"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/README.md",
+      "sha256": "f2b53835ecefefc566d0ab6f0e1724a14207fdd67edf0e32567d3fdbf27d6eb5"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/assurance-report.md",
+      "sha256": "dcea9f0a2d77a10097af693f9d72e3bab75d69c4131e81276729f84407ff656e"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/change-inventory.json",
+      "sha256": "e1493a2f3f44d10d33f2f923deed1689136d4df25dcf31b47d19b01811402d8a"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/design-corrections.md",
+      "sha256": "ba0113cfca9849a7a93974da0ead3943fd1cfae3e29992c0fb4e737c889533e1"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/findings-register.json",
+      "sha256": "7918d7acd7bb9a5caac53a83ffb74e34272d4d5bd8e0c6fe10e39db43cccba82"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/findings.md",
+      "sha256": "2c1ab36894fb167fdb871d5284db4c17a09e160a5575bb32d4ab2675d1968524"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/follow-up.md",
+      "sha256": "1c973cc4dc06dcb2a230f2575f029a8b242ff82c55e3e308431551de32882107"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/history/README.md",
+      "sha256": "b62e4bf9380d713fdebdb4132b4080cfe999af073e9ce04ef2d19043c897e769"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/history/manifest.json",
+      "sha256": "db28fe73c9baaf33714cd9aa55dff98b70dc2b006468d2eb827262fafa55bb95"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/history/suite/.agent/decisions/DEC-0006-mode-boundaries-and-uncertain-effects.md",
+      "sha256": "2da4a4f37bb6d48f2eb190e744bf379967dcbe583dbd9fab40423b9d9a8d1742"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/history/suite/docs/architecture/2026-09-26/backlog.md",
+      "sha256": "bfb022ad4f050025e9deb732f4bb6b224de570de064e3734cc1cea879bc457bd"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/history/suite/docs/architecture/2026-09-26/question-register.json",
+      "sha256": "c2d4e902e34177fbb7e35b4302c94431101ac7b67a228eea9ed4274901ef39de"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/history/suite/docs/architecture/2026-09-26/question-register.md",
+      "sha256": "d4e1c93fa117766a7d87343a4419113e0ede784902dc1d275f470fbf517727eb"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/history/suite/docs/architecture/2026-09-26/target-architecture.md",
+      "sha256": "f15a863a54027cb47148a74f1c8a1397d8a2f9a2e3bb14777b750e093c322d51"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/history/suite/docs/architecture/2026-09-26/technology-options.md",
+      "sha256": "34d5a11fe47728852f464abed2d348e6a771d6f7c904ef6db39479983824bed4"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/history/suite/docs/architecture/2026-09-26/workflow-options.md",
+      "sha256": "45553a77228997262e9a9705914357428af5af9d44c4fb042f72c973a371666d"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/history/suite/plectarium-product-build-packet-v1/spec/artifact-result-provenance.md",
+      "sha256": "94f4e4913268ce7e3b31f29d59bfe84e857b5bc81f472c0aea60f4e952edf280"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/history/suite/plectarium-product-build-packet-v1/spec/failure-recovery-and-idempotency.md",
+      "sha256": "8a4378f6724aed923602bb2469b3198999a14dc0c186d56d171b8585d8646575"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/history/suite/plectarium-product-build-packet-v1/spec/invariants.md",
+      "sha256": "f4416e35925044af78cf909c565867edaafaf1275770c7adacbf613b46988627"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/history/suite/plectarium-product-build-packet-v1/spec/request-plan-and-approval.md",
+      "sha256": "32ce9dda28156baf7bde1e14e5b4771844da10b3b24ad3bc956a74dff0eab9ef"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/history/suite/plectarium-product-build-packet-v1/spec/runner-coordination.md",
+      "sha256": "e1cb54c2de257b1df79b7d252f2935b23b54c61bec97c54decc31138f84f6211"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/requirements-and-boundaries.md",
+      "sha256": "9d2ef9975f535aba121d3b90d963e0094fc94e3c602bf18be1afb0c0378124cc"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/reviewed-inputs.json",
+      "sha256": "9138def1f7fabc0b0be2728c6712a16dc96aa627c1586be274ceb7ea6ac23e56"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/technology-review.md",
+      "sha256": "a4f93179f2391182516d13e861d9fd812791518be041f9b30c84995ebe101ec3"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/verification/workflow-review.md",
+      "sha256": "eec3745e84383db169abebabce512e73745cfd179534c46f89d9527f7bbc2c9e"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/workflow-options.md",
+      "sha256": "f1dfd7fc06141f851de9de8225cdf1c0ee36e62cfeef271778948de9c4b23ce4"
+    },
+    {
+      "layer": "project_source",
+      "path": "docs/architecture/2026-09-26/workflow-sources.json",
+      "sha256": "bdfd432de3b7f2ed7e83d5dea9fc756189fc666feea78262f6a940dde875ce3e"
     },
     {
       "layer": "project_source",
@@ -695,12 +935,12 @@
     {
       "layer": "project_source",
       "path": "docs/specialists.md",
-      "sha256": "6dae755c83edad9ec677f733e3a0415ef16afaf9e4a30a473543d2576fb179b9"
+      "sha256": "6364a2c9a6b7934ff9d78667fbb07a9a50174aa822eed402abab8702853aa51d"
     },
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/ARCHITECTURE.md",
-      "sha256": "f3c4032c393ad962d0d0ca32bc24293a771b0881f4a50513cbe0bd602282046e"
+      "sha256": "18e335b35c72c508f44cadfe673b3334100a7f3f70c1777525c1009bfea323d8"
     },
     {
       "layer": "project_source",
@@ -710,7 +950,7 @@
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/DECISIONS.md",
-      "sha256": "b475aabbd129c1c76406a3795a18a9e0eb6cf8d84542b3c2df052c88fddd5a84"
+      "sha256": "7bcf10be5b94eaf6de770e277c0c36f718dbba6a9fd57189cafcdd69024ce59f"
     },
     {
       "layer": "project_source",
@@ -720,17 +960,17 @@
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/OPEN-QUESTIONS.md",
-      "sha256": "81f267c72a6413a40a3a83265b032eb59cd071a317a4b88137d9151e4de5169e"
+      "sha256": "e141c6ceff7c3fd410282dcbad077871c579b2a312ba6d65b8bc68a3c6c8155d"
     },
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/PACKET-CHECKSUMS.sha256",
-      "sha256": "59f62261f11fb7f220304b0f5b223cb88ea0eb9530bf34159eaf8cf917b4148b"
+      "sha256": "9f00ba3a79576b5f3817701097eaa89ebf26582ebaf2ff6eb71de5ede667b5ab"
     },
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/PACKET-MANIFEST.json",
-      "sha256": "490c917e675304b6cc77a042d74b27ae4de80eed4355fe710ed37d9fd9da66bb"
+      "sha256": "7d3be115332abc553b4a9a0ea79078a158b73c9e56d96c8756b376664ed8414e"
     },
     {
       "layer": "project_source",
@@ -939,18 +1179,23 @@
     },
     {
       "layer": "project_source",
+      "path": "plectarium-product-build-packet-v1/design/adr/ADR-008.md",
+      "sha256": "70e349c38db8117552f5c89277ca62dbad578a30077d479957f73358d059d4e8"
+    },
+    {
+      "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/design/data-ownership.md",
       "sha256": "8c4c63d04c4a8eec3f583b469cf3a149b0b68dac53402783d7a01c2936f9b2f3"
     },
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/design/decision-ledger.md",
-      "sha256": "af49b8950e66e310e03c17b91aa2eadf011e0553c32ccecd378075f158fa0a5a"
+      "sha256": "7aea9dfa21430bdc4d1e495549725cd123796d6d1a9ce0dc562d7888114e0beb"
     },
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/design/decisions.yaml",
-      "sha256": "de63bf666c3ce3537e7371a0d2fcba8e0b8ec51442bb215d052b13328f4ba482"
+      "sha256": "9972d4f862d38ccbd09c20f91b0baaafc453140e6ea2f97ff160e1350f29aa6d"
     },
     {
       "layer": "project_source",
@@ -1150,12 +1395,12 @@
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/spec/artifact-result-provenance.md",
-      "sha256": "94f4e4913268ce7e3b31f29d59bfe84e857b5bc81f472c0aea60f4e952edf280"
+      "sha256": "93d18c90b7c4b7f76935abf2e3f0951237ca3ce48ae2d3390a0148447db2a927"
     },
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/spec/catalog-and-discovery.md",
-      "sha256": "61e8aa7863069a9fa72b6b063b13bf842e070e2ce754505f994a516a21760519"
+      "sha256": "be8f8c16555d066e495eeb87d64762ce3e7410e17f9eef9382713d8265e607be"
     },
     {
       "layer": "project_source",
@@ -1165,7 +1410,7 @@
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/spec/failure-recovery-and-idempotency.md",
-      "sha256": "8a4378f6724aed923602bb2469b3198999a14dc0c186d56d171b8585d8646575"
+      "sha256": "5492b5f96a2e5aa714cbda2f545b3a59a89968075c663ac84d7a1143233ec9d4"
     },
     {
       "layer": "project_source",
@@ -1180,7 +1425,7 @@
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/spec/invariants.md",
-      "sha256": "f4416e35925044af78cf909c565867edaafaf1275770c7adacbf613b46988627"
+      "sha256": "9193782557b5d5a4b54f5df393ca4e56dad88e26ddd889f4d6246d1dd74bd2cf"
     },
     {
       "layer": "project_source",
@@ -1205,12 +1450,12 @@
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/spec/request-plan-and-approval.md",
-      "sha256": "32ce9dda28156baf7bde1e14e5b4771844da10b3b24ad3bc956a74dff0eab9ef"
+      "sha256": "e948d79b050151ba7a3824e512c15b14a671f9da2dfb81965d35d430448e38e1"
     },
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/spec/runner-coordination.md",
-      "sha256": "e1cb54c2de257b1df79b7d252f2935b23b54c61bec97c54decc31138f84f6211"
+      "sha256": "523361bd1efa2aeba9122b84cff2a0994f82e703cb295fb3851e6c64f1481635"
     },
     {
       "layer": "project_source",
@@ -1484,6 +1729,11 @@
     },
     {
       "layer": "project_source",
+      "path": "scripts/validate_design_pass.py",
+      "sha256": "dc370c543ef608d24cf2cc620c1e9c7e43beecd5fbd64e79d475d6b2a4c3d878"
+    },
+    {
+      "layer": "project_source",
       "path": "src/plectarium_contracts/__init__.py",
       "sha256": "2fb79adaeed96918ff3ec88209f728ada5533c32b5ab8ab0259058362f7778bf"
     },
@@ -1503,10 +1753,10 @@
       "sha256": "f2a9bd9c3d0b46816e3e8789c4461f44068e73d7fbda52ffe089c21179173352"
     }
   ],
-  "generated_on": "2026-11-25T15:20:16.272028+00:00",
-  "generation_id": "b1d78db92849e62ca6d6abf9fdc1a688",
+  "generated_on": "2026-11-30T02:27:06.085819+00:00",
+  "generation_id": "5819431f905a526947510efff9a359ef",
   "harness_kernel_version": "1.0.0",
   "profile": "high-assurance",
   "schema_version": "project-dossier.manifest.v1",
-  "source_fingerprint": "4150c76d2c6999e5a207f21430909e04d6a3a87f3410cfd03c1fde19fbb23bed"
+  "source_fingerprint": "ab04333e3913882d78ff3cce7992c5b08d42045258588cc87eb279faebc50dfc"
 }
