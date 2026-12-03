@@ -795,7 +795,7 @@
     {
       "layer": "agent_harness",
       "path": "AGENTS.md",
-      "sha256": "cf86db113622a0e389e982c4681995ad5e8b25a94c3d502ca6d67e9f6ece43ce"
+      "sha256": "b3e0e2981ba3507cf4d54e0eaa3b3dd550fcd7e66e4d8f49287458b39d819580"
     },
     {
       "layer": "project_source",
@@ -1015,7 +1015,7 @@
     {
       "layer": "project_source",
       "path": "docs/specialists.md",
-      "sha256": "6364a2c9a6b7934ff9d78667fbb07a9a50174aa822eed402abab8702853aa51d"
+      "sha256": "660d27d3ca2f405fd7235ecc47eda6c21a5497784cdd1379c8ff1eb29ea8896c"
     },
     {
       "layer": "project_source",
@@ -1045,12 +1045,12 @@
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/PACKET-CHECKSUMS.sha256",
-      "sha256": "9f00ba3a79576b5f3817701097eaa89ebf26582ebaf2ff6eb71de5ede667b5ab"
+      "sha256": "f4403181b66bb0761d2280c4f9e4fd56d6821b7eb5931aa172b1c539158f39e2"
     },
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/PACKET-MANIFEST.json",
-      "sha256": "7d3be115332abc553b4a9a0ea79078a158b73c9e56d96c8756b376664ed8414e"
+      "sha256": "c676c609c7b43093b82317286a1d3f7b1d7dbc128336faac46aabd70db0a6704"
     },
     {
       "layer": "project_source",
@@ -1480,7 +1480,7 @@
     {
       "layer": "project_source",
       "path": "plectarium-product-build-packet-v1/spec/catalog-and-discovery.md",
-      "sha256": "be8f8c16555d066e495eeb87d64762ce3e7410e17f9eef9382713d8265e607be"
+      "sha256": "15ca0775188facd9ac6e722b75507a36fa397580fb155e422a4a20961d9da8af"
     },
     {
       "layer": "project_source",
@@ -1833,10 +1833,10 @@
       "sha256": "f2a9bd9c3d0b46816e3e8789c4461f44068e73d7fbda52ffe089c21179173352"
     }
   ],
-  "generated_on": "2026-12-03T14:18:30.501721+00:00",
-  "generation_id": "16b50941cf7f238763f365e3f58a6503",
+  "generated_on": "2026-12-03T15:11:01.245405+00:00",
+  "generation_id": "e6fa9353652be7d80f06a297f1449738",
   "harness_kernel_version": "1.0.0",
   "profile": "high-assurance",
   "schema_version": "project-dossier.manifest.v1",
-  "source_fingerprint": "a5f562cdc163f4ade7d56d9209e4e9d477a5ae00ed64d6724d716ce49c23864a"
+  "source_fingerprint": "5923bfcb00cf4695319411f8e4792992e4b4f74e77a0342fc2a24c27284c2aec"
 }

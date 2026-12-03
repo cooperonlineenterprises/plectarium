@@ -1,7 +1,7 @@
 {
   "authority": "generated_non_authoritative_point_in_time",
-  "generated_at": "2026-12-03T14:18:30.501721+00:00",
-  "generation_id": "16b50941cf7f238763f365e3f58a6503",
+  "generated_at": "2026-12-03T15:11:01.245405+00:00",
+  "generation_id": "e6fa9353652be7d80f06a297f1449738",
   "generator_version": "1.0.0",
   "limitations": [
     "Fingerprint proves declared byte identity, not correctness or authority.",
@@ -376,5 +376,5 @@
     "tests/test_layout_guards.py"
   ],
   "schema_version": "harness.generated-manifest.v1",
-  "source_fingerprint": "a5f562cdc163f4ade7d56d9209e4e9d477a5ae00ed64d6724d716ce49c23864a"
+  "source_fingerprint": "5923bfcb00cf4695319411f8e4792992e4b4f74e77a0342fc2a24c27284c2aec"
 }

@@ -48,6 +48,10 @@ remains subordinate to the current operator invocation. Plectarium owns suite
 product semantics; it consumes pinned family contracts and never acquires
 capability-domain or Octon governance authority.
 
+## Interface, language, and packaging
+
+Follow the sibling family [interface, language, and packaging guidelines](../../plectarium-family/repo/docs/development/interface-language-and-packaging-guidelines.md) when planning or changing CLI interfaces, structured JSON contracts, thin agent skills, language tiers, or release packaging (`DEC-0014` in `plectarium-family`). It is local family guidance and grants no authority.
+
 ## Work and closure
 
 Use a task record for significant work and a successor decision for changes to
