@@ -1,9 +1,9 @@
 ---
 {
   "schema_version": "harness.evidence.v1",
-  "id": "EVD-0015",
+  "id": "EVD-0020",
   "title": "Show each specialist’s name and job wherever people choose",
-  "task": "TASK-0008",
+  "task": "TASK-0009",
   "recorded_at": "2026-11-25",
   "result": "local_scope_verified",
   "subject_revision_or_fingerprint": "specialist-discovery on the local November 25 source tree"

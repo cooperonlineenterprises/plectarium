@@ -1,10 +1,12 @@
 {
   "schema_version": "harness.current-state.v1",
   "project_slug": "plectarium",
-  "updated_at": "2026-11-25",
+  "updated_at": "2026-12-03",
   "authority": "Compact operational view derived from authoritative task, decision, and evidence records. This file does not grant permission.",
   "adoption_status": "adopted_local_foundation",
-  "active_tasks": [],
+  "active_tasks": [
+    "TASK-0008"
+  ],
   "accepted_decisions": [
     "DEC-0001",
     "DEC-0002",
@@ -18,19 +20,24 @@
   ],
   "fresh_evidence": [
     "EVD-0014",
-    "EVD-0015"
+    "EVD-0017",
+    "EVD-0018",
+    "EVD-0019",
+    "EVD-0020"
   ],
   "blocked_by": [],
   "pending_gates": [
-    "exact_protocol_and_runtime_qualification_remain_separate_from_completed_design_verification"
+    "exact_protocol_and_runtime_qualification_remain_separate_from_completed_design_verification",
+    "remote_main_post_merge_validation"
   ],
-  "next_action": "Use TEST-UX-003 when implementing specialist selection and keep the exact-coordinate support decision separate. Independent architecture verification is complete. Scope the next owner task through docs/architecture/2026-09-26/verification/follow-up.md (suite) or verification/README.md (family); retain all implementation, contract, pilot and external-owner gates.",
+  "next_action": "Use TEST-UX-003 when implementing specialist selection and keep the exact-coordinate support decision separate. Independent architecture verification is complete. Scope the next owner task through docs/architecture/2026-09-26/verification/follow-up.md (suite) or verification/README.md (family); retain all implementation, contract, pilot and external-owner gates. Close TASK-0008 once remote-main post-merge CI receipts are recorded.",
   "external_effects_authorized": false,
-  "external_effect_scope": "No external mutation; user-authorized public primary-source research reads only.",
-  "external_effects_observed": "Public primary-source reads; local documentation/successor and disposable suite-owned experiments. No upgrades, services, commits, publication, deployment or production effects.",
+  "external_effect_scope": "No standing external mutation; current sync PR reconciles local main with origin/main through protect-main required CI.",
+  "external_effects_observed": "Public primary-source reads; local architecture decision pass, specialist discovery, and origin/main CI workflow reconciled.",
   "limitations": [
     "Design corrections adopted and independently rechecked; implementation and qualification are not established.",
     "Schema bytes, immutable pins and product code preserved.",
-    "Unresolved owner/pilot/evidence work has a concrete prioritized handoff."
+    "Unresolved owner/pilot/evidence work has a concrete prioritized handoff.",
+    "CI is scoped repository validation, not product readiness or autonomous integration."
   ]
 }
