@@ -780,7 +780,7 @@
     {
       "layer": "project_source",
       "path": ".github/workflows/validate.yml",
-      "sha256": "d4b27ce1f2cb3297f19efdedffaedf519ebf40432005647c62cec5d4882cd600"
+      "sha256": "b6279ae55016efc11aa59afcbb5915c1aa2b65f8dc6a57d898b56133142d7358"
     },
     {
       "layer": "project_source",
@@ -1833,10 +1833,10 @@
       "sha256": "f2a9bd9c3d0b46816e3e8789c4461f44068e73d7fbda52ffe089c21179173352"
     }
   ],
-  "generated_on": "2026-12-03T15:11:01.245405+00:00",
-  "generation_id": "e6fa9353652be7d80f06a297f1449738",
+  "generated_on": "2026-12-03T21:50:02.186686+00:00",
+  "generation_id": "069d25bf598d7040671409dfb592624f",
   "harness_kernel_version": "1.0.0",
   "profile": "high-assurance",
   "schema_version": "project-dossier.manifest.v1",
-  "source_fingerprint": "5923bfcb00cf4695319411f8e4792992e4b4f74e77a0342fc2a24c27284c2aec"
+  "source_fingerprint": "92591f5b676245445df8b54267facc6a8c88355ed2b63b360cefd41089b2afd6"
 }

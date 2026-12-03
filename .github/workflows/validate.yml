@@ -78,8 +78,8 @@ jobs:
           if lock.get("repository") != "https://github.com/cooperonlineenterprises/plectarium-family.git":
               raise SystemExit("The family source must be the declared public HTTPS repository")
           commit = lock.get("git_commit", "")
-          if not re.fullmatch(r"[0-9a-f]{40}", commit):
-              raise SystemExit("The family lock requires an exact commit")
+          if not re.fullmatch(r"[0-9a-f]{40}(?:[0-9a-f]{24})?", commit):
+              raise SystemExit("The family lock requires an exact SHA-1 or SHA-256 commit")
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
               output.write(f"commit={commit}\n")
           PY
